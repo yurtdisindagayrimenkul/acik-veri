@@ -1,0 +1,26 @@
+# Siteden açık veri dosyalarını her gün çeker; değişiklik varsa commit eder.
+name: Veriyi güncelle
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dosyaları çek
+        run: |
+          set -e
+          S=https://yurtdisindagayrimenkul.com
+          curl -fsS -o veri/rakamlar.csv $S/veri/rakamlar.csv
+          curl -fsS -o veri/rakamlar.json $S/veri/rakamlar.json
+          curl -fsS -o veri/golden-visa-endeksi.json $S/endeks/golden-visa.json
+      - name: Değişiklik varsa kaydet
+        run: |
+          git config user.name "yurtdisindagayrimenkul-bot"
+          git config user.email "hello@yurtdisindagayrimenkul.com"
+          git add veri
+          git diff --cached --quiet || (git commit -m "Veri güncellemesi $(date -u +%F)" && git push)
