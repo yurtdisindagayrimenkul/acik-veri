@@ -1,0 +1,134 @@
+{
+  "ad": "Golden visa durum endeksi",
+  "yayinci": "Yurtdışında Gayrimenkul",
+  "url": "https://yurtdisindagayrimenkul.com/endeks/golden-visa/",
+  "lisans": {
+    "ad": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "atif": "Kaynak: Yurtdışında Gayrimenkul, yurtdisindagayrimenkul.com",
+  "ay": "2026-11",
+  "tarih": "2026-11-29",
+  "sonDogrulama": "2026-11-23",
+  "not": "Genel bilgidir; göç ya da hukuk tavsiyesi değildir. Başvurudan önce resmî kaynaktan güncel koşulları kontrol edin.",
+  "programlar": [
+    {
+      "ulke": "Yunanistan",
+      "ad": "Golden visa: diğer bölgeler",
+      "durum": "acik",
+      "esik": "400.000 €",
+      "kaynakAd": "Enterprise Greece",
+      "kaynakUrl": "https://newsletters.enterprisegreece.gov.gr/newsletter-articles/greece-adjusts-golden-visa-program-amid-rising-outlook-for-property-market/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/yunanistanda-ev-almak/"
+    },
+    {
+      "ulke": "Yunanistan",
+      "ad": "Golden visa: Atina, Selanik ve büyük adalar",
+      "durum": "acik",
+      "esik": "800.000 €",
+      "kaynakAd": "Enterprise Greece",
+      "kaynakUrl": "https://newsletters.enterprisegreece.gov.gr/newsletter-articles/greece-adjusts-golden-visa-program-amid-rising-outlook-for-property-market/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/yunanistanda-ev-almak/"
+    },
+    {
+      "ulke": "Yunanistan",
+      "ad": "Golden visa: dönüşüm ve restorasyon",
+      "durum": "acik",
+      "esik": "250.000 €",
+      "kaynakAd": "Enterprise Greece",
+      "kaynakUrl": "https://newsletters.enterprisegreece.gov.gr/newsletter-articles/greece-adjusts-golden-visa-program-amid-rising-outlook-for-property-market/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/yunanistanda-ev-almak/"
+    },
+    {
+      "ulke": "Dubai (BAE)",
+      "ad": "Golden visa: mülk yatırımcısı",
+      "durum": "acik",
+      "esik": "2 milyon AED",
+      "kaynakAd": "Dubai Land Department",
+      "kaynakUrl": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/dubaide-ev-almak/"
+    },
+    {
+      "ulke": "Kıbrıs (Güney)",
+      "ad": "Kalıcı oturum: Regulation 6(2) yatırım yolu",
+      "durum": "acik",
+      "esik": "300.000 €",
+      "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
+      "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/baslarken/ev-alarak-oturum-veren-ulkeler/"
+    },
+    {
+      "ulke": "Malta",
+      "ad": "Malta Permanent Residence Programme (MPRP)",
+      "durum": "acik",
+      "esik": "375.000 €",
+      "kaynakAd": "Residency Malta Agency",
+      "kaynakUrl": "https://residencymalta.gov.mt/legal-framework-mprp-2/",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/baslarken/ev-alarak-oturum-veren-ulkeler/"
+    },
+    {
+      "ulke": "Letonya",
+      "ad": "Mülk yoluyla geçici oturum",
+      "durum": "kapandi",
+      "esik": "Kapandı: 15 Eylül 2026",
+      "kaynakAd": "PMLP (Vatandaşlık ve Göç İşleri İdaresi)",
+      "kaynakUrl": "https://www.pmlp.gov.lv/lv/jaunums/speka-stajas-jaunais-imigracijas-likums-galvenas-izmainas-un-prasibas",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/baslarken/ev-alarak-oturum-veren-ulkeler/"
+    },
+    {
+      "ulke": "Macaristan",
+      "ad": "Ev alımıyla oturum",
+      "durum": "yok",
+      "esik": "Ev alımı yolu yok",
+      "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/baslarken/ev-alarak-oturum-veren-ulkeler/"
+    },
+    {
+      "ulke": "İspanya",
+      "ad": "Golden visa",
+      "durum": "kapandi",
+      "esik": "Kapandı: 3 Nisan 2025",
+      "kaynakAd": "La Moncloa",
+      "kaynakUrl": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2025/020425-fin-golden-visa.aspx",
+      "sonDogrulama": "2026-11-23"
+    },
+    {
+      "ulke": "Portekiz",
+      "ad": "Golden visa: mülk yolu",
+      "durum": "kapandi",
+      "esik": "Kapandı: 2023",
+      "kaynakAd": "Diário da República: Lei n.º 56/2023",
+      "kaynakUrl": "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+      "sonDogrulama": "2026-11-23"
+    },
+    {
+      "ulke": "İngiltere",
+      "ad": "Mülk yoluyla oturum",
+      "durum": "yok",
+      "esik": "Mülk yolu yok",
+      "kaynakAd": "GOV.UK",
+      "kaynakUrl": "https://www.gov.uk/government/news/tier-1-investor-visa-route-closes-over-security-concerns",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/ingilterede-ev-almak/"
+    },
+    {
+      "ulke": "ABD",
+      "ad": "Mülk yoluyla oturum",
+      "durum": "yok",
+      "esik": "Mülk yolu yok",
+      "kaynakAd": "U.S. Department of State (9 FAM 402.9)",
+      "kaynakUrl": "https://fam.state.gov/fam/09FAM/09FAM040209.html",
+      "sonDogrulama": "2026-11-23",
+      "rehber": "/ulkeler/amerikada-ev-almak/"
+    }
+  ]
+}
