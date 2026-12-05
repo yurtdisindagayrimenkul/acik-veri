@@ -7,8 +7,8 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "atif": "Kaynak: Yurtdışında Gayrimenkul, yurtdisindagayrimenkul.com",
-  "sonGuncelleme": "2026-12-01",
-  "kayitSayisi": 1403,
+  "sonGuncelleme": "2026-12-05",
+  "kayitSayisi": 1414,
   "not": "Her kayıt birincil kaynağı ve son doğrulama tarihiyle. Genel bilgidir; yatırım, vergi ya da hukuk tavsiyesi değildir.",
   "kayitlar": [
     {
@@ -646,7 +646,7 @@
     {
       "kimlik": "ae-yanit-gv-aile-ucret",
       "deger": "5.774,50 AED",
-      "aciklama": "DLD golden visa hizmetinde 10 yıllık aile üyesi (ve ayrıca anne-baba) oturum izni ücreti, kişi başına.",
+      "aciklama": "DLD golden visa hizmetinde 10 yıllık aile üyesi (ve ayrıca anne baba) oturum izni ücreti, kişi başına.",
       "kaynakAd": "Dubai Land Department: Golden Visa – Investor",
       "kaynakUrl": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
       "sonDogrulama": "2026-11-23"
@@ -974,10 +974,10 @@
     {
       "kimlik": "bg-k-kalici-sure",
       "deger": "5 yıl",
-      "aciklama": "Bulgaristan: m. 24/1, b. 19 kapsamında uzun süreli oturum izni alan ve yatırımı bu süre boyunca koruyan yabancının sürekli (постоянно) oturum için başvurabilmesi (Yabancılar Kanunu m. 25/1, b. 17).",
-      "kaynakAd": "Bulgaristan Dışişleri Bakanlığı: Закон за чужденците в Република България (konsolide metin)",
-      "kaynakUrl": "https://www.mfa.bg/upload/138160/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%B7%D0%B0%20%D1%87%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D1%82%D0%B5%20%D0%B2%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F.pdf",
-      "sonDogrulama": "2026-11-23"
+      "aciklama": "Bulgaristan: m. 24/1, b. 19 kapsamında uzun süreli oturum izni alan ve yatırımı bu süre boyunca koruyan yabancının sürekli (постоянно) oturum için başvurabilmesi (Yabancılar Kanunu m. 25/1, t. 17).",
+      "kaynakAd": "Bulgaristan Çalışma ve Sosyal Politika Bakanlığı: Закон за чужденците в Република България (konsolide metin, son değişiklik ДВ бр. 55/16.06.2026)",
+      "kaynakUrl": "https://www.mlsp.government.bg/uploads/78/sdrmi/za-chuzhdentsite-v-republika-blgariya-poslizm-dv-br55-ot-2026.pdf",
+      "sonDogrulama": "2026-12-04"
     },
     {
       "kimlik": "bg-k-miras-devir-sure",
@@ -989,19 +989,35 @@
     },
     {
       "kimlik": "bg-k-oturum-esik",
-      "deger": "600.000 leva",
-      "aciklama": "Bulgaristan: yabancının Bulgaristan’daki taşınmaz mülkiyeti edinimine yatırdığı ve uzun süreli (продължително) oturum iznine dayanak olan asgari tutar (Yabancılar Kanunu m. 24/1, b. 19; ödeme Bulgar lisanslı bir bankadaki hesaba yapılmış olmalı, krediyle alımda kalan borç %25’i aşmamalı).",
-      "kaynakAd": "Bulgaristan Dışişleri Bakanlığı: Закон за чужденците в Република България (konsolide metin, ДВ бр. 79/2024’e kadar)",
-      "kaynakUrl": "https://www.mfa.bg/upload/138160/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%B7%D0%B0%20%D1%87%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D1%82%D0%B5%20%D0%B2%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F.pdf",
-      "sonDogrulama": "2026-11-23"
+      "deger": "306.775 €",
+      "aciklama": "Bulgaristan: yabancının Bulgaristan’daki taşınmaz mülkiyeti edinimine yatırdığı ve uzun süreli (продължително) oturum iznine dayanak olan asgari tutar (Yabancılar Kanunu m. 24/1, b. 19). Tutar 4 Aralık 2026’dan beri euro olarak yazılıyor; önceki “600.000 leva” ifadesinin yerine Държавен вестник бр. 108/01.12.2026 ile “306 775 евро” geldi. Ödeme Bulgar lisanslı bir kredi kuruluşundaki hesaba yapılmış olmalı, krediyle alımda kalan borç %25’i aşmamalı.",
+      "kaynakAd": "Държавен вестник бр. 108/01.12.2026: Закон за изменение и допълнение на Закона за чужденците в Република България, § 7",
+      "kaynakUrl": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247729",
+      "sonDogrulama": "2026-12-05"
     },
     {
       "kimlik": "bg-k-oturum-esik-euro",
       "deger": "306.775,13 €",
-      "aciklama": "Bakanlar Kurulu’nun 28 Temmuz 2026’da Meclis’e sunduğu Yabancılar Kanunu değişiklik tasarısında, m. 24/1, b. 19’daki 600.000 leva tutarının euro karşılığı olarak önerilen tutar (tasarı; kabul durumu doğrulanmadı).",
-      "kaynakAd": "Bulgaristan Ulusal Meclisi: Yabancılar Kanunu değişiklik tasarısı, No. 52-602-01-29 (28.07.2026)",
-      "kaynakUrl": "https://www.parliament.bg/bills/52/52-602-01-29.rtf",
-      "sonDogrulama": "2026-11-23"
+      "aciklama": "Yabancılar Kanunu m. 24/1, b. 19’daki 600.000 leva eşiğinin euro karşılığı: Euro’ya Geçiş Kanunu m. 11/2, 12 ve 13’e göre mevzuattaki leva tutarları 1 € = 1,95583 leva sabit kuruyla euro sayılır, iki haneye yuvarlanır (600.000 / 1,95583 = 306.775,13). Bakanlar Kurulu’nun 28.07.2026 tasarısı (No. 52-602-01-29) da aynı tutarı önermişti.",
+      "kaynakAd": "Закон за въвеждане на еврото в Република България (Euro’ya Geçiş Kanunu), m. 11–13; ДВ бр. 70/2024, son değişiklik бр. 115/2025",
+      "kaynakUrl": "https://elhovo-rs.justice.bg/upload/136279/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%B7%D0%B0%20%D0%B2%D1%8A%D0%B2%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D0%B5%D0%B2%D1%80%D0%BE%D1%82%D0%BE%20%D0%B2%20%D0%A0%D0%91.pdf",
+      "sonDogrulama": "2026-12-04"
+    },
+    {
+      "kimlik": "bg-k-oturum-esik-yeni",
+      "deger": "306.775 €",
+      "aciklama": "Bulgaristan Yabancılar Kanunu m. 24/1, b. 19’daki asgari taşınmaz yatırımı: “600 000 лв.” ifadesinin yerine yazılan tutar (değiştirme kanunu § 7/1/в). Meclis 18 Kasım 2026’da kabul etti (No. 52-602-01-29), Cumhurbaşkanı 26 Kasım 2026’da 349 sayılı kararnameyle yayımlattı; kanun Държавен вестник бр. 108, 1 Aralık 2026’da yayımlandı. Kanunda ayrı yürürlük hükmü yok; Anayasa m. 5/5’e göre yayımdan üç gün sonra, 4 Aralık 2026’da yürürlüğe girdi.",
+      "kaynakAd": "Държавен вестник бр. 108/01.12.2026: Закон за изменение и допълнение на Закона за чужденците в Република България, § 7",
+      "kaynakUrl": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247729",
+      "sonDogrulama": "2026-12-05"
+    },
+    {
+      "kimlik": "bg-k-surekli-kalis-sarti",
+      "deger": "6 ay ve 1 gün",
+      "aciklama": "Yabancılar Kanunu m. 40/1’e eklenen t. 24 (değiştirme kanunu § 17): sürekli oturum sahibi bir önceki takvim yılında Bulgaristan’da bu süre kadar kalmaması iznin geri alınma sebepleri arasına girdi. İstisnalar m. 25/1, t. 2, 3, 4, 6, 7, 8, 11, 13, 16 ve m. 25г; mülk yatırımından gelen sürekli oturum (m. 25/1, t. 17) istisnalar arasında yok. Kanun ДВ бр. 108, 1 Aralık 2026’da yayımlandı, 4 Aralık 2026’da yürürlüğe girdi (Anayasa m. 5/5); mevcut izin sahipleri için ayrı bir geçiş hükmü yok.",
+      "kaynakAd": "Държавен вестник бр. 108/01.12.2026: Закон за изменение и допълнение на Закона за чужденците в Република България, § 17",
+      "kaynakUrl": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247729",
+      "sonDogrulama": "2026-12-05"
     },
     {
       "kimlik": "bg-k-tarim-ikamet",
@@ -4324,6 +4340,22 @@
       "sonDogrulama": "2026-11-24"
     },
     {
+      "kimlik": "gr-devir-vergisi",
+      "deger": "%3,09",
+      "aciklama": "Yunanistan'da taşınmaz devir vergisi: vergiye esas değerin %3'ü; ana vergi üzerine belediyeler lehine %3 pay eklenir (toplam %3,09). Taraflar ortak beyanname verir, vergi sözleşmeden önce ödenir.",
+      "kaynakAd": "AADE: Real Estate Transfer Tax (Calculation of tax)",
+      "kaynakUrl": "https://www.aade.gr/en/greeks-abroad-non-residents/property-taxation/real-estate-transfer-tax",
+      "sonDogrulama": "2026-12-05"
+    },
+    {
+      "kimlik": "gr-devir-vergisi-2027",
+      "deger": "%15,45",
+      "aciklama": "5355/2026 sayılı Kanun (ΦΕΚ Α΄ 188/13.11.2026): 1 Temmuz 2027'den itibaren imzalanan kesin sözleşmelerde, AB ve AEA dışında vergi mukimi gerçek kişilerin konut alımında devir vergisi oranı %15; belediye payıyla toplam %15,45. Şirket alımları ve konut dışı taşınmazlar bu hükmün dışında.",
+      "kaynakAd": "Kanun 5355/2026, ΦΕΚ Α΄ 188/13.11.2026 (foronews.gr özeti, 15 Kasım 2026)",
+      "kaynakUrl": "https://foronews.gr/6/index.php/forologika/oikonomia/1898-nomos-5355-2026-psifistike-apo-ti-vouli-kai-dimosieythike-sto-fek-oles-oi-allages-se-forous-epidomata-misthoys-kai-syntakseis",
+      "sonDogrulama": "2026-12-05"
+    },
+    {
       "kimlik": "gr-fiyat-atina",
       "deger": "%5,0",
       "aciklama": "Atina'da daire fiyatlarında yıllık nominal değişim, 2026 2. çeyrek, geçici veri.",
@@ -4574,7 +4606,7 @@
     {
       "kimlik": "gr-gv-yururluk",
       "deger": "5 Nisan 2024",
-      "aciklama": "Law 5100/2024 m. 64’ün (Göç Kanunu m. 100’ün yeni metni) yürürlüğe girdiği tarih: 800.000 € / 400.000 € / 250.000 € eşikleri, tek mülk, 120 m² ve kısa dönem kira yasağı bu tarihten itibaren. Dönüşüm yolunda kullanım değişikliğinin bu tarihte ya da sonrasında tamamlanmış olması gerekir. Ortak kimlikler yunanistan-gv-yuksek, yunanistan-gv-diger ve yunanistan-gv-donusum için yürürlük notu budur (hizli-veri.json’da yalnızca “Law 5100/2024” yazıyor).",
+      "aciklama": "Law 5100/2024 m. 64’ün (Göç Kanunu m. 100’ün yeni metni) yürürlüğe girdiği tarih: 800.000 € / 400.000 € / 250.000 € eşikleri, tek mülk, 120 m² ve kısa dönem kira yasağı bu tarihten itibaren. Dönüşüm yolunda kullanım değişikliğinin bu tarihte ya da sonrasında tamamlanmış olması gerekir.",
       "kaynakAd": "Göç ve İltica Bakanlığı: Genelge 9 (24.9.2024), Bölüm I.Β ve II.γ",
       "kaynakUrl": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf",
       "sonDogrulama": "2026-11-23"
@@ -4722,6 +4754,14 @@
       "kaynakAd": "Göç ve İltica Bakanlığı: Νόμιμη Μετανάστευση Ιούλιος 2026, Παράρτημα Β (Πίνακας 12α)",
       "kaynakUrl": "https://migration.gov.gr/wp-content/uploads/2026/08/%CE%A0%CE%91%CE%A1%CE%91%CE%A1%CE%A4%CE%97%CE%9C%CE%91-%CE%92_%CE%99%CE%BF%CF%8D%CE%BB%CE%B9%CE%BF%CF%82_2026_%CE%A5%CE%9C%CE%91-GR-%CE%95%CE%BD%CE%B7%CE%BC%CE%B5%CF%81%CF%89%CF%84%CE%B9%CE%BA%CF%8C-%CE%99%CE%BF%CF%8D%CE%BB%CE%B9%CE%BF%CF%82-%CE%92-%CE%9D%CF%8C%CE%BC%CE%B9%CE%BC%CE%B7-%CE%9C%CE%B5%CF%84%CE%B1%CE%BD%CE%AC%CF%83%CF%84%CE%B5%CF%85%CF%83%CE%B7.pdf",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "gr-kira-attika-m2",
+      "deger": "9,2 €/m²",
+      "aciklama": "Attika'da 2026 ortalama aylık konut kirası (metrekare başına); RE/MAX Greece üzerinden gerçekleşen kiralama işlemlerinden hesaplandı, 2025'te 8,9 €/m². Şirket verisi, resmî istatistik değil.",
+      "kaynakAd": "RE/MAX Greece, Protothema: The 2026 rent map (3 Eylül 2026)",
+      "kaynakUrl": "https://en.protothema.gr/?p=887776",
+      "sonDogrulama": "2026-12-05"
     },
     {
       "kimlik": "gr-kisa-kira-atina-bitis",
@@ -5374,7 +5414,7 @@
     {
       "kimlik": "kira-gr-gv-ceza",
       "deger": "50.000 €",
-      "aciklama": "Yunanistan’da yatırımcı oturum izni için alınan konutun paylaşım ekonomisi çerçevesinde kısa dönem kiraya ya da alt kiraya verilmesi hâlinde, iznin iptaline ek olarak uygulanan idari para cezası (Law 5100/2024 m. 64 ile değişik Göç Kanunu m. 100/7A).",
+      "aciklama": "Yunanistan’da yatırımcı oturum izni için alınan konutun paylaşım ekonomisinde kısa dönem kiraya ya da alt kiraya verilmesi hâlinde, iznin iptaline ek olarak uygulanan idari para cezası (Law 5100/2024 m. 64 ile değişik Göç Kanunu m. 100/7A).",
       "kaynakAd": "migration.gov.gr: Law 5100/2024 (Law 5167/2024 ile kodifiye metin)",
       "kaynakUrl": "https://migration.gov.gr/wp-content/uploads/2025/03/%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-5100_2024-%CE%BA%CF%89%CE%B4%CE%B9%CE%BA%CE%BF%CF%80%CE%BF%CE%B9%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82-%CE%BC%CE%B5-%CF%84%CE%BF%CE%BD-5167_2024-%CE%A6%CE%95%CE%9A-%CE%91-49_5.4.2024.pdf",
       "sonDogrulama": "2026-11-23"
@@ -6846,7 +6886,7 @@
     {
       "kimlik": "tr-kambiyo-bsmv",
       "deger": "binde 2",
-      "aciklama": "Kambiyo muamelelerinde satış tutarı üzerinden BSMV oranı; 98/11591 sayılı BKK ekinin 1/1-e bendi, 29/9/2020 tarihli ve 3031 sayılı Cumhurbaşkanı Kararıyla (RG 30/9/2020, 31260) yüzde 1'den binde 2'ye indirildi. Bu tarihten sonra değişiklik olup olmadığı ve istisnalar uzman tarafından doğrulanacak.",
+      "aciklama": "Kambiyo muamelelerinde satış tutarı üzerinden BSMV oranı; 98/11591 sayılı BKK ekinin 1/1-e bendi, 29/9/2020 tarihli ve 3031 sayılı Cumhurbaşkanı Kararıyla (RG 30/9/2020, 31260) yüzde 1'den binde 2'ye indirildi. Bu tarihten sonra değişiklik olup olmadığını ve istisnaları uzman doğrulayacak.",
       "kaynakAd": "Resmî Gazete 30 Eylül 2020, sayı 31260: 3031 sayılı Cumhurbaşkanı Kararı",
       "kaynakUrl": "https://www.resmigazete.gov.tr/eskiler/2020/09/20200930-17.pdf",
       "sonDogrulama": "2026-11-24"
@@ -8190,7 +8230,7 @@
     {
       "kimlik": "uk-gk-lisans-hazirlik",
       "deger": "6 ay",
-      "aciklama": "Taslak yönetmeliğe göre yerel konut yetkilisinin lisans bölgesi ilan edildikten sonra lisans düzenini kurmak için sahip olacağı süre; ardından lisanssız işletmenin suç sayılmasından önce 3 aylık geçiş dönemi gelir.",
+      "aciklama": "Taslak yönetmeliğe göre, lisans bölgesi ilan edildikten sonra yerel konut yetkilisine lisans düzenini kurması için tanınan süre; ardından lisanssız işletmenin suç sayılmasından önce 3 aylık geçiş dönemi gelir.",
       "kaynakAd": "MHCLG: Supported housing licensing regime – consultation on draft regulations (15 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/government/consultations/supported-housing-licensing-regime-consultation-on-draft-regulations/supported-housing-licensing-regime-consultation-on-draft-regulations",
       "sonDogrulama": "2026-11-24"
@@ -9694,7 +9734,7 @@
     {
       "kimlik": "uk-yeni-ev-teminat",
       "deger": "10 yıllık",
-      "aciklama": "GOV.UK'ye göre yeni evlerin çoğunda büyük yapısal sorunlar için bulunan teminat (warranty) süresi; genel kusurlar için 2 yıl. Teminat mülkün tamamını kapsamayabilir. CMA'ya göre yasal zorunluluk değil, kredi kurumlarının çoğu şart koşuyor.",
+      "aciklama": "GOV.UK'ye göre yeni evlerin çoğunda büyük yapısal sorunlar için bulunan teminat (warranty) süresi; genel kusurlar için 2 yıl. Teminat mülkün tamamını kapsamayabilir. CMA'ya göre yasal zorunluluk yok; kredi kurumlarının çoğu şart koşuyor.",
       "kaynakAd": "GOV.UK (MHCLG): How to buy a home",
       "kaynakUrl": "https://www.gov.uk/government/publications/how-to-buy-a-home/how-to-buy",
       "sonDogrulama": "2026-11-23"
@@ -9706,6 +9746,54 @@
       "kaynakAd": "GOV.UK: Historic move to dismantle leasehold and transform homeownership",
       "kaynakUrl": "https://www.gov.uk/government/news/historic-move-to-dismantle-leasehold-and-transform-homeownership",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "urun-uk-yeni-fiyat",
+      "deger": "244.000 £",
+      "aciklama": "İngiltere'de incelediğimiz 8 yeni yapı daire projesinin (Manchester, Birmingham, Liverpool ve diğerleri) medyan satış fiyatı, Kasım 2026; bine yuvarlandı.",
+      "kaynakAd": "Yurtdışında Gayrimenkul proje incelemesi: 8 İngiltere yeni yapı projesi",
+      "kaynakUrl": "https://yurtdisindagayrimenkul.com/hakkinda/proje-incelemesi/",
+      "sonDogrulama": "2026-12-03"
+    },
+    {
+      "kimlik": "urun-uk-yeni-kira",
+      "deger": "1.098 £",
+      "aciklama": "Aynı 8 projede satıcının kira iddiası yerine kullandığımız, benzer dairelerin doğrulanmış kira ilanlarının (Zoopla, Rightmove) medyan aylık kirası.",
+      "kaynakAd": "Yurtdışında Gayrimenkul proje incelemesi: kira ilanı doğrulaması (Zoopla, Rightmove)",
+      "kaynakUrl": "https://yurtdisindagayrimenkul.com/hakkinda/proje-incelemesi/",
+      "sonDogrulama": "2026-12-03"
+    },
+    {
+      "kimlik": "urun-us-emlak-vergisi",
+      "deger": "%1,18",
+      "aciklama": "Aynı 13 evde yıllık emlak vergisinin (şehrin yeni alıcı için tahmini) satış fiyatına oranının medyanı; evden eve %0,37 ile %3,18 arasında değişiyor.",
+      "kaynakAd": "Yurtdışında Gayrimenkul proje incelemesi: Detroit ve Cuyahoga County vergi tahminleri",
+      "kaynakUrl": "https://yurtdisindagayrimenkul.com/hakkinda/proje-incelemesi/",
+      "sonDogrulama": "2026-12-03"
+    },
+    {
+      "kimlik": "urun-us-fiyat",
+      "deger": "109.900 $",
+      "aciklama": "Detroit ve Cleveland'da incelediğimiz 13 kiralık tek aile ve dubleks evin medyan satış fiyatı (satıcı belgeleri, Kasım–Aralık 2026). Hesaplayıcının ABD ürün ortalaması.",
+      "kaynakAd": "Yurtdışında Gayrimenkul proje incelemesi: 13 ABD evi (satıcı belgeleri, şehir kayıtları)",
+      "kaynakUrl": "https://yurtdisindagayrimenkul.com/hakkinda/proje-incelemesi/",
+      "sonDogrulama": "2026-12-03"
+    },
+    {
+      "kimlik": "urun-us-kira",
+      "deger": "1.580 $",
+      "aciklama": "Aynı 13 evin ZIP koduna ve oda sayısına göre HUD Small Area Fair Market Rent (SAFMR, FY2026) değerlerinin medyanı; Section 8 kirasının üst sınırına yakın ölçü.",
+      "kaynakAd": "HUD: FY2026 Small Area Fair Market Rents",
+      "kaynakUrl": "https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html",
+      "sonDogrulama": "2026-12-03"
+    },
+    {
+      "kimlik": "urun-us-sigorta",
+      "deger": "800 $",
+      "aciklama": "İncelediğimiz ABD evlerinden satıcı belgesinde sigorta yazan 10'unda yıllık sigorta tutarının medyanı.",
+      "kaynakAd": "Yurtdışında Gayrimenkul proje incelemesi: satıcı belgeleri (10 ev)",
+      "kaynakUrl": "https://yurtdisindagayrimenkul.com/hakkinda/proje-incelemesi/",
+      "sonDogrulama": "2026-12-03"
     },
     {
       "kimlik": "us-bolge-bati",
@@ -10862,7 +10950,7 @@
     {
       "kimlik": "us-yanit-nyc-condo-kirada",
       "deger": "%60",
-      "aciklama": "New York City’de kat mülkiyetli dairelerin (condominium) 2023’te kiracı tarafından oturulan payı (318.000 dolu condo dairesinin 191.100’ü).",
+      "aciklama": "New York City’de kat mülkiyetli dairelerin (condominium) 2023’te kiracıların oturduğu payı (318.000 dolu condo dairesinin 191.100’ü).",
       "kaynakAd": "NYC HPD: 2023 New York City Housing and Vacancy Survey, Selected Initial Findings (Table 2)",
       "kaynakUrl": "https://www.nyc.gov/assets/hpd/downloads/pdfs/about/2023-nychvs-selected-initial-findings.pdf",
       "sonDogrulama": "2026-11-23"
@@ -11198,7 +11286,7 @@
     {
       "kimlik": "yat-yanit-tr-kisa-kira-gun",
       "deger": "100 gün",
-      "aciklama": "Türkiye’de 7464 sayılı Kanun’a göre turizm amaçlı kiralamanın tanımındaki azami süre: konutun en fazla bu süreyle her türlü amaçla kiralanması (m. 2/g). Bu tür kiralamada sözleşmeden önce Kültür ve Turizm Bakanlığı’ndan izin belgesi alınması zorunludur (m. 3).",
+      "aciklama": "Türkiye’de 7464 sayılı Kanun’a göre turizm amaçlı kiralamanın tanımındaki azami süre: konutun en fazla bu süreyle her türlü amaçla kiralanması (m. 2/g). Bu tür kiralamada sözleşmeden önce Kültür ve Turizm Bakanlığı’ndan izin belgesi almak zorunludur (m. 3).",
       "kaynakAd": "Resmî Gazete: 7464 sayılı Konutların Turizm Amaçlı Kiralanmasına ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (2 Kasım 2023, sayı 32357)",
       "kaynakUrl": "https://www.resmigazete.gov.tr/eskiler/2023/11/20231102-16.htm",
       "sonDogrulama": "2026-11-23"
