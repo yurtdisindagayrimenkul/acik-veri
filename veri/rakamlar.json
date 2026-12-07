@@ -7,8 +7,8 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "atif": "Kaynak: Yurtdışında Gayrimenkul, yurtdisindagayrimenkul.com",
-  "sonGuncelleme": "2026-12-05",
-  "kayitSayisi": 1414,
+  "sonGuncelleme": "2026-12-06",
+  "kayitSayisi": 1444,
   "not": "Her kayıt birincil kaynağı ve son doğrulama tarihiyle. Genel bilgidir; yatırım, vergi ya da hukuk tavsiyesi değildir.",
   "kayitlar": [
     {
@@ -970,6 +970,30 @@
       "kaynakAd": "Dubai Government Media Office (12 Ocak 2026)",
       "kaynakUrl": "https://mediaoffice.ae/en/news/2026/january/12-01/dubais-real-estate-market-records-new-historic-milestone",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "b90-eur",
+      "deger": "yaklaşık 82.300 €",
+      "aciklama": "Türetilmiş (bizim hesabımız): 90.000 $’ın ECB’nin 23 Kasım 2026 euro/dolar referans kuruyla (1,0939) euro karşılığı.",
+      "kaynakAd": "European Central Bank: Euro foreign exchange reference rates",
+      "kaynakUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sonDogrulama": "2026-11-24"
+    },
+    {
+      "kimlik": "b90-gbp",
+      "deger": "yaklaşık 68.800 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): 90.000 $’ın ECB’nin 23 Kasım 2026 referans kurlarıyla (euro/dolar 1,0939, euro/sterlin 0,83673) sterlin karşılığı.",
+      "kaynakAd": "European Central Bank: Euro foreign exchange reference rates",
+      "kaynakUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sonDogrulama": "2026-11-24"
+    },
+    {
+      "kimlik": "b90-me-m2",
+      "deger": "yaklaşık 32 m²",
+      "aciklama": "Türetilmiş (bizim hesabımız): 90.000 $’ın euro karşılığının (yaklaşık 82.300 €, ECB 23 Kasım 2026) Karadağ’da yeni konutun 2026 2. çeyrek ortalama m² fiyatına (2.557 €, MONSTAT) bölümü; alım masrafları düşülmeden.",
+      "kaynakAd": "MONSTAT: Yeni konut fiyatları, 2026 2. çeyrek; ECB euro referans kurları",
+      "kaynakUrl": "https://monstat.org/uploads/files/gradjevinarstvo/Cijene%20stanova%20u%20novogradnji/2026/2/Cijene%20stanova%20u%20novogradnji_II_kvartal_2026.pdf",
+      "sonDogrulama": "2026-11-24"
     },
     {
       "kimlik": "bg-k-kalici-sure",
@@ -5302,10 +5326,10 @@
     {
       "kimlik": "kim-uk-sdlt-iade",
       "deger": "2 yıl",
-      "aciklama": "Yerleşik olmayan alıcı ek oranının iadesi için başvuru süresi: işlemin geçerlilik tarihinden itibaren; kişi bu pencerede kesintisiz 365 günlük bir dönemde en az 183 gün Birleşik Krallık’ta bulunmuş olmalı.",
+      "aciklama": "Yerleşik olmayan alıcı ek oranının iadesi için başvuru süresi, işlemin geçerlilik tarihinden itibaren. Şart ayrı: bütün alıcılar gerçek kişi olmalı ve kesintisiz 365 günlük bir dönemde en az 183 gün Birleşik Krallık’ta bulunmuş olmalı; bu dönem işlemden en çok 364 gün önce başlar, en çok 365 gün sonra biter.",
       "kaynakAd": "GOV.UK: Apply for a repayment of the non-UK resident SDLT surcharge",
       "kaynakUrl": "https://www.gov.uk/guidance/apply-for-a-repayment-of-the-non-uk-resident-stamp-duty-land-tax-surcharge",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-06"
     },
     {
       "kimlik": "kim-uk-sdlt-yabanci",
@@ -5602,6 +5626,22 @@
       "kaynakAd": "U.S. Census Bureau: Quarterly Residential Vacancies and Homeownership, Third Quarter 2026 (28 Ekim 2026)",
       "kaynakUrl": "https://www.census.gov/housing/hvs/files/qtr326/Q326press.pdf",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "kis-kktc-kalis",
+      "deger": "90 gün",
+      "aciklama": "KKTC: Türk vatandaşına ilk girişte verilen kalış süresi (İkamet İzinleri ve Vizeler Tüzüğü m. 28A(6)); vizeyle kalış her girişte bu süreyi ve her 180 günde bu süreyi geçemez (m. 7(2)); daha uzun kalacak yabancı ikamet izni almak zorundadır (m. 11(1)). T.C. Dışişleri Bakanlığı: umuma mahsus pasaport hamilleri 90 güne kadar vizeden muaf.",
+      "kaynakAd": "KKTC Merkezi Mevzuat Dairesi: İkamet İzinleri ve Vizeler Tüzüğü (5 Ekim 2026 itibarıyla birleştirilmiş)",
+      "kaynakUrl": "https://mevzuat.gov.ct.tr/Portals/48/Ikamet%20Izinleri%20ve%20Vizeler%20Tuzugu%2005_10_2026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "kis-schengen-kalis",
+      "deger": "herhangi 180 günde en fazla 90 gün",
+      "aciklama": "Schengen Sınırlar Kodu (Tüzük (AB) 2016/399) m. 6/1: üçüncü ülke vatandaşının üye devletler topraklarında kısa kalışı; her kalış günü için önceki 180 gün dikkate alınır. Süre Schengen alanının tamamı için birlikte sayılır.",
+      "kaynakAd": "EUR-Lex: Tüzük (AB) 2016/399, Schengen Sınırlar Kodu, m. 6",
+      "kaynakUrl": "https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng",
+      "sonDogrulama": "2026-12-06"
     },
     {
       "kimlik": "kur-aed-try",
@@ -6562,6 +6602,206 @@
       "kaynakAd": "Mitos (Ulusal İdari Prosedürler Sicili): Έκδοση οικοδομικών αδειών (e-Άδειες)",
       "kaynakUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%88%CE%BA%CE%B4%CE%BF%CF%83%CE%B7_%CE%BF%CE%B9%CE%BA%CE%BF%CE%B4%CE%BF%CE%BC%CE%B9%CE%BA%CF%8E%CE%BD_%CE%B1%CE%B4%CE%B5%CE%B9%CF%8E%CE%BD_(e-%CE%86%CE%B4%CE%B5%CE%B9%CE%B5%CF%82)",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "pt-al-bolge-degerlendirme",
+      "deger": "2 yıl",
+      "aciklama": "Lizbon RMAL m. 3-A/2: sınırlama bölgelerinin Belediye Meclisi’nce yeniden değerlendirilme aralığı; belediye encümeni bu arada aylık oranlara göre listeyi güncelleyebilir.",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-bos-bina",
+      "deger": "3 yıl",
+      "aciklama": "Lizbon RMAL m. 5/2 ve 6/1-a: sınırlama bölgesinde istisnai kayda konu olabilecek binanın tamamen boş kalmış olması gereken asgari süre (bütünüyle yenileme şartıyla).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-dl76-yururluk",
+      "deger": "1 Kasım 2024",
+      "aciklama": "Decreto-Lei 76/2024’ün yürürlük günü (m. 7: yayımı izleyen ayın ilk günü; yayım 23 Ekim 2024).",
+      "kaynakAd": "Diário da República, 1.ª série, n.º 206 (23 Ekim 2024): Decreto-Lei n.º 76/2024",
+      "kaynakUrl": "https://files.diariodarepublica.pt/1s/2024/10/20600/0000300031.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-esik-goreli",
+      "deger": "%5",
+      "aciklama": "Lizbon RMAL m. 4: oranı bu eşik ile %10 arasında olan freguesia ya da mahalle göreli sınırlama bölgesidir (yeni kayıt yalnız belediyenin istisnai izniyle).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-esik-mutlak",
+      "deger": "%10",
+      "aciklama": "Lizbon RMAL m. 4: alojamento local işletmelerinin daimi konut sayısına oranı bu eşiğe ulaşan belediye, freguesia ya da mahalle mutlak sınırlama bölgesidir (yeni kayıt kural olarak kapalı).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-iptal-2026",
+      "deger": "6.765",
+      "aciklama": "Lizbon belediyesinin zorunlu sigortayı belgelemeyen işletmeler gerekçesiyle iptal ettiği alojamento local kaydı (süreç 1 Şubat 2026’da tamamlandı); basın haberi, resmî kararı göremedik.",
+      "kaynakAd": "ECO (basın, ikincil): Lisboa ajusta níveis de contenção do Alojamento Local após ‘limpeza’ de registos (6 Nisan 2026)",
+      "kaynakUrl": "https://eco.sapo.pt/2026/04/06/lisboa-ajusta-niveis-de-contencao-do-alojamento-local-apos-limpeza-de-registos/",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-istisna-sure",
+      "deger": "5 yıl",
+      "aciklama": "Lizbon RMAL m. 7/5: sınırlama bölgesinde istisnai izinle verilen yeni kaydın süresi; bölge sınırlamada kaldıkça yenilenmez.",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-itiraz-sure",
+      "deger": "60 gün",
+      "aciklama": "DL 128/2014 m. 6/9 (DL 76/2024 metni): belediye başkanının kayıt başvurusuna itiraz edebileceği azami süre.",
+      "kaynakAd": "Diário da República, 1.ª série, n.º 206 (23 Ekim 2024): Decreto-Lei n.º 76/2024",
+      "kaynakUrl": "https://files.diariodarepublica.pt/1s/2024/10/20600/0000300031.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-itiraz-sure-sinirlama",
+      "deger": "90 gün",
+      "aciklama": "DL 128/2014 m. 6/9 (DL 76/2024 metni): sınırlama bölgesindeki başvurularda belediyenin itiraz süresi.",
+      "kaynakAd": "Diário da República, 1.ª série, n.º 206 (23 Ekim 2024): Decreto-Lei n.º 76/2024",
+      "kaynakUrl": "https://files.diariodarepublica.pt/1s/2024/10/20600/0000300031.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-kira-gecmisi",
+      "deger": "5 yıl",
+      "aciklama": "Lizbon RMAL m. 6/2-a: sınırlama bölgesinde son bu süre içinde konut kira sözleşmesi bulunan mülke istisnai kayıt verilmez (ulusal kanunun izin verdiği asgari süre 2 yıl, DL 128/2014 m. 15-B).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-lizbon-oran",
+      "deger": "%7,0",
+      "aciklama": "Lizbon belediyesinin geneli için alojamento local oranı, 1 Kasım 2025 verisi; %10’u aşsaydı bütün şehir mutlak sınırlamaya girecekti.",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-mahalle-goreli-2026",
+      "deger": "11",
+      "aciklama": "Nisan 2026 güncellemesinden sonra Lizbon’da göreli sınırlamadaki mahalle sayısı; basın haberi (Público’ya atfen), resmî kararı göremedik.",
+      "kaynakAd": "ECO (basın, ikincil): Lisboa ajusta níveis de contenção do Alojamento Local após ‘limpeza’ de registos (6 Nisan 2026)",
+      "kaynakUrl": "https://eco.sapo.pt/2026/04/06/lisboa-ajusta-niveis-de-contencao-do-alojamento-local-apos-limpeza-de-registos/",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-mahalle-mutlak-2026",
+      "deger": "22",
+      "aciklama": "Nisan 2026 güncellemesinden sonra Lizbon’da mutlak sınırlamadaki mahalle sayısı; basın haberi (Público’ya atfen), resmî kararı göremedik.",
+      "kaynakAd": "ECO (basın, ikincil): Lisboa ajusta níveis de contenção do Alojamento Local após ‘limpeza’ de registos (6 Nisan 2026)",
+      "kaynakUrl": "https://eco.sapo.pt/2026/04/06/lisboa-ajusta-niveis-de-contencao-do-alojamento-local-apos-limpeza-de-registos/",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oda-ikamet",
+      "deger": "3 yıl",
+      "aciklama": "Lizbon RMAL m. 6/1-b: oda kiralama istisnası için evin malikin daimi konutu ve vergi ikametgâhı olması gereken asgari süre.",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oda-sure",
+      "deger": "1 yıl",
+      "aciklama": "Lizbon RMAL m. 7/6: göreli sınırlama bölgesinde malikin kendi evinde oda kiralamasına verilen istisnai iznin süresi; şartlar sürdükçe yenilenebilir.",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-arroios",
+      "deger": "%13,5",
+      "aciklama": "Arroios freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-avenidas-novas",
+      "deger": "%6,6",
+      "aciklama": "Avenidas Novas freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-estrela",
+      "deger": "%10,8",
+      "aciklama": "Estrela freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-misericordia",
+      "deger": "%43,8",
+      "aciklama": "Misericórdia freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-santo-antonio",
+      "deger": "%25,1",
+      "aciklama": "Santo António freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-sao-vicente",
+      "deger": "%16,1",
+      "aciklama": "São Vicente freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-oran-smm",
+      "deger": "%66,9",
+      "aciklama": "Santa Maria Maior freguesia’sında alojamento local işletmelerinin daimi konut sayısına oranı, 1 Kasım 2025 verisi (Aralık 2025 sınıflandırmasının dayanağı).",
+      "kaynakAd": "Diário da República: Aviso n.º 29926-A/2025/2, Ek IV, Şekil 3 (veri: RNAL, 1 Kasım 2025)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-rmal-yururluk",
+      "deger": "6 Aralık 2025",
+      "aciklama": "Lizbon RMAL ikinci değişikliğinin yürürlük günü (Diário da República’da yayımlanmasının ertesi günü; Belediye Meclisi kararı 2 Aralık 2025, Deliberação n.º 570/AML/2025).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-site-karar-sure",
+      "deger": "90 gün",
+      "aciklama": "Lizbon RMAL m. 12/3: kat malikleri kurulunun iptal talebine belediyenin karar verme süresi (ön dinlemede yapılan savunmadan itibaren).",
+      "kaynakAd": "Diário da República, 2.ª série, n.º 235, Suplemento (5 Aralık 2025): Município de Lisboa, Aviso n.º 29926-A/2025/2 (RMAL ikinci değişikliği)",
+      "kaynakUrl": "https://files.diariodarepublica.pt/2s/2025/12/235000001/0000200026.pdf",
+      "sonDogrulama": "2026-12-06"
+    },
+    {
+      "kimlik": "pt-al-site-yasak",
+      "deger": "5 yıl",
+      "aciklama": "DL 128/2014 m. 9/8-b (DL 76/2024 metni): kat malikleri kurulunun itirazıyla iptal edilen kayıttan sonra mülkün kısa dönem kiraya verilemeyeceği azami süre (süre kararda belirlenir).",
+      "kaynakAd": "Diário da República, 1.ª série, n.º 206 (23 Ekim 2024): Decreto-Lei n.º 76/2024",
+      "kaynakUrl": "https://files.diariodarepublica.pt/1s/2024/10/20600/0000300031.pdf",
+      "sonDogrulama": "2026-12-06"
     },
     {
       "kimlik": "pt-k-casapronta",
