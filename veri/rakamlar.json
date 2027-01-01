@@ -7,8 +7,8 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "atif": "Kaynak: Yurtdışında Gayrimenkul, yurtdisindagayrimenkul.com",
-  "sonGuncelleme": "2026-12-06",
-  "kayitSayisi": 1444,
+  "sonGuncelleme": "2027-01-01",
+  "kayitSayisi": 1552,
   "not": "Her kayıt birincil kaynağı ve son doğrulama tarihiyle. Genel bilgidir; yatırım, vergi ya da hukuk tavsiyesi değildir.",
   "kayitlar": [
     {
@@ -450,6 +450,14 @@
       "kaynakAd": "Dubai Land Department: Dubai Real Estate Market Annual Data Review 2025",
       "kaynakUrl": "https://dubailand.gov.ae/en/open-data/research/dubai-real-estate-market-annual-data-review-2025",
       "sonDogrulama": "2026-11-23"
+    },
+    {
+      "kimlik": "ae-kira-tahliye-ihbar",
+      "deger": "3 ay",
+      "aciklama": "Dubai: aksi kararlaştırılmadıkça tahliye gerekçesinin kiracıya en az kaç ay önce bildirileceği (31/2026 sayılı Kanun; Resmî Gazete’de yayımlandığı gün yürürlüğe girer, yayım tarihi doğrulanamadı).",
+      "kaynakAd": "WAM: Law No. (31) of 2026 ve Law No. (25) of 2026 (25 Aralık 2026)",
+      "kaynakUrl": "https://www.wam.ae/en/article/c3xhb3c-mohammed-bin-rashid-issues-two-laws-rental",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "ae-kredi-azami-vade",
@@ -1156,12 +1164,12 @@
       "sonDogrulama": "2026-11-24"
     },
     {
-      "kimlik": "ca-k-c42-ucuncu-okuma",
-      "deger": "20 Kasım 2026",
-      "aciklama": "Kanada: C-42 tasarısının Avam Kamarası’nda üçüncü okumadan geçtiği tarih; 24 Kasım 2026 itibarıyla Senato’da birinci okuma yapılmadı, Kraliyet onayı yok.",
-      "kaynakAd": "LEGISinfo: Bill C-42 (45-1)",
+      "kimlik": "ca-k-c42-onay",
+      "deger": "16 Aralık 2026",
+      "aciklama": "Kanada: C-42 tasarısının Kraliyet onayı alarak yasalaştığı tarih (S.C. 2026, c. 31).",
+      "kaynakAd": "LEGISinfo: Bill C-42, Kraliyet onayı 16 Aralık 2026 (S.C. 2026, c. 31)",
       "kaynakUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "ca-k-ca-nufus",
@@ -1917,19 +1925,11 @@
     },
     {
       "kimlik": "dg-ca-yasak-bitis",
-      "deger": "1 Ocak 2027",
-      "aciklama": "Kanada: yabancıların konut alım yasağının yürürlükteki bitiş tarihi (2024’te uzatıldı).",
-      "kaynakAd": "Department of Finance Canada: two-year extension to ban on foreign ownership (4 Şubat 2024)",
-      "kaynakUrl": "https://www.canada.ca/en/department-finance/news/2024/02/government-announces-two-year-extension-to-ban-on-foreign-ownership-of-canadian-housing.html",
-      "sonDogrulama": "2026-11-23"
-    },
-    {
-      "kimlik": "dg-ca-yasak-teklif",
       "deger": "1 Ocak 2029",
-      "aciklama": "Kanada: Bill C-42 ile önerilen yeni bitiş tarihi; Kasım 2026’da Avam Kamarası’nda üçüncü okumada, henüz yasalaşmadı.",
-      "kaynakAd": "LEGISinfo: Bill C-42, Grocery and Housing Affordability Act",
+      "aciklama": "Kanada: yabancıların konut alım yasağını koyan kanunun yürürlükten kalkacağı tarih (Bill C-42, Kraliyet onayı 16 Aralık 2026; S.C. 2026, c. 31).",
+      "kaynakAd": "LEGISinfo: Bill C-42, Kraliyet onayı 16 Aralık 2026 (S.C. 2026, c. 31)",
       "kaynakUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "dg-cy-ceza-hapis",
@@ -3949,11 +3949,11 @@
     },
     {
       "kimlik": "fr-k-ziyaretci-gelir",
-      "deger": "17.735,19 €",
-      "aciklama": "Fransa’da çalışmadan kendi kaynaklarıyla yaşayacak yabancıya verilen “visiteur” oturum kartında tek kişi için gösterilmesi gereken yıllık asgari kaynak (aylık net 1.477,93 €).",
+      "deger": "18.023,34 €",
+      "aciklama": "Fransa’da çalışmadan kendi kaynaklarıyla yaşayacak yabancıya verilen “visiteur” oturum kartında tek kişi için gösterilmesi gereken yıllık asgari kaynak.",
       "kaynakAd": "Service-Public: Carte de séjour temporaire « visiteur » (F302)",
       "kaynakUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-07"
     },
     {
       "kimlik": "fy-es-kira-tufe",
@@ -4358,10 +4358,10 @@
     {
       "kimlik": "gr-bol-uzatma-acik",
       "deger": "31 Aralık 2027",
-      "aciklama": "Başbakanın 7 Eylül 2026’da Selanik Uluslararası Fuarı’nda açıkladığı, Atina’nın 1.–3. ve Selanik’in 1. belediye bölgesindeki yeni kayıt yasağının uzatılacağı tarih. Basına yansıyan bilgidir; bu tarihte resmî uzatma kararı görülmedi.",
-      "kaynakAd": "To Vima: Gov’t to extend short-term lease restrictions in Athens, Thessaloniki (7 Eylül 2026)",
-      "kaynakUrl": "https://www.tovima.com/finance/govt-to-extend-short-term-lease-restrictions-in-athens-thessaloniki/",
-      "sonDogrulama": "2026-11-24"
+      "aciklama": "Atina’nın 1.–3. ve Selanik’in 1. belediye bölgesindeki yeni kayıt yasağının uzatıldığı tarih (Απόφαση 216515 ΕΞ 2026, 23 Aralık 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "gr-devir-vergisi",
@@ -4375,9 +4375,9 @@
       "kimlik": "gr-devir-vergisi-2027",
       "deger": "%15,45",
       "aciklama": "5355/2026 sayılı Kanun (ΦΕΚ Α΄ 188/13.11.2026): 1 Temmuz 2027'den itibaren imzalanan kesin sözleşmelerde, AB ve AEA dışında vergi mukimi gerçek kişilerin konut alımında devir vergisi oranı %15; belediye payıyla toplam %15,45. Şirket alımları ve konut dışı taşınmazlar bu hükmün dışında.",
-      "kaynakAd": "Kanun 5355/2026, ΦΕΚ Α΄ 188/13.11.2026 (foronews.gr özeti, 15 Kasım 2026)",
-      "kaynakUrl": "https://foronews.gr/6/index.php/forologika/oikonomia/1898-nomos-5355-2026-psifistike-apo-ti-vouli-kai-dimosieythike-sto-fek-oles-oi-allages-se-forous-epidomata-misthoys-kai-syntakseis",
-      "sonDogrulama": "2026-12-05"
+      "kaynakAd": "ΑΑΔΕ Genelgesi Ο. 3055/2026 (ΑΔΑ ΨΔΒ946ΜΠ3Ζ-ΛΘΕ): Kanun 5355/2026 m. 16 ve m. 53/8, ΦΕΚ Α΄ 188/13.11.2026",
+      "kaynakUrl": "https://diavgeia.gov.gr/doc/%CE%A8%CE%94%CE%92946%CE%9C%CE%A03%CE%96-%CE%9B%CE%98%CE%95",
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "gr-fiyat-atina",
@@ -4789,11 +4789,11 @@
     },
     {
       "kimlik": "gr-kisa-kira-atina-bitis",
-      "deger": "31 Aralık 2026",
-      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 225563 ΕΞ 2025, ΦΕΚ Β' 7200/31.12.2025). Hükümet Eylül 2026'da 2027 sonuna uzatma açıkladı; resmî kararı izleyin.",
-      "kaynakAd": "ΦΕΚ Β' 7200/31.12.2025: Απόφαση 225563 ΕΞ 2025",
-      "kaynakUrl": "https://www.taxheaven.gr/circulars/51775/225563-ex-12-12-2025",
-      "sonDogrulama": "2026-11-23"
+      "deger": "31 Aralık 2027",
+      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 216515 ΕΞ 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "gr-kisa-kira-atina-ceza",
@@ -4821,11 +4821,11 @@
     },
     {
       "kimlik": "gr-kisa-kira-selanik-bitis",
-      "deger": "31 Aralık 2026",
-      "aciklama": "Selanik 1. belediye bölgesinde yeni kayıt yasağının yürürlükteki bitiş tarihi; ortak bakanlar kararıyla uzatılabilir.",
-      "kaynakAd": "OT.gr: New restrictions on short-term rentals come into force in Thessaloniki",
-      "kaynakUrl": "https://www.ot.gr/2026/07/01/english-edition/new-restrictions-on-short-term-rentals-come-into-force-in-thessaloniki/",
-      "sonDogrulama": "2026-11-23"
+      "deger": "31 Aralık 2027",
+      "aciklama": "Selanik 1. belediye topluluğunda yeni kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 216515 ΕΞ 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "gr-sinir-bildirim",
@@ -5022,15 +5022,7 @@
     {
       "kimlik": "hu-k-basvuru-suresi",
       "deger": "30 gün",
-      "aciklama": "2023. évi XC. törvény 22. § (5): misafir yatırımcı vizesiyle Macaristan’a ilk girişten sonra oturum izni başvurusunun yapılacağı azami süre.",
-      "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
-      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23"
-    },
-    {
-      "kimlik": "hu-k-bildirim",
-      "deger": "5 gün",
-      "aciklama": "2023. évi XC. törvény 22. § (12): yatırım belgesine dayanak bilgilerdeki değişikliğin elektronik başvuru sistemi üzerinden bildirilme süresi.",
+      "aciklama": "1 Ocak 2027’de kapanan programın kuralı (31 Aralık 2026’da yürürlükteki metin). 2023. évi XC. törvény 22. § (5): misafir yatırımcı vizesiyle Macaristan’a ilk girişten sonra oturum izni başvurusunun yapılacağı azami süre.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-23"
@@ -5038,15 +5030,7 @@
     {
       "kimlik": "hu-k-elde-tutma",
       "deger": "5 yıl",
-      "aciklama": "2023. évi XC. törvény 22. § (9): gayrimenkul fonu payının doğrudan alınıp kesintisiz elde tutulması gereken asgari süre.",
-      "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
-      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23"
-    },
-    {
-      "kimlik": "hu-k-fon-konut-oran",
-      "deger": "%40",
-      "aciklama": "2023. évi XC. törvény 22. § (9): misafir yatırımcı izninde pay alınan gayrimenkul fonunun net varlık değerinin Macaristan’daki konut nitelikli mülklere yatırılmış asgari oranı.",
+      "aciklama": "1 Ocak 2027’de kapanan programın kuralı (31 Aralık 2026’da yürürlükteki metin). 2023. évi XC. törvény 22. § (9): gayrimenkul fonu payının doğrudan alınıp kesintisiz elde tutulması gereken asgari süre.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-23"
@@ -5057,7 +5041,7 @@
       "aciklama": "251/2014. (X. 2.) Korm. rendelet 3. §: yabancının tarım ve orman arazisi dışındaki taşınmazı edinmesine ilişkin izin başvurusunda karar süresi.",
       "kaynakAd": "Nemzeti Jogszabálytár: 251/2014. (X. 2.) Korm. rendelet",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2014-251-20-22",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2027-01-01"
     },
     {
       "kimlik": "hu-k-uzun-karar",
@@ -5065,7 +5049,7 @@
       "aciklama": "2023. évi XC. törvény 82. §: uzun süreli oturum kartı başvurusunda ilk derece makamın karar süresi.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2027-01-01"
     },
     {
       "kimlik": "hu-k-uzun-sure",
@@ -5073,7 +5057,7 @@
       "aciklama": "2023. évi XC. törvény 83. § (1)(a): uzun süreli oturum kartı (nemzeti tartózkodási kártya) için başvurudan hemen önce Macaristan’da hukuka uygun ve kesintisiz oturma süresi; misafir yatırımcı izni 83. § (5)’teki dışlanan izinler arasında yer almaz.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2027-01-01"
     },
     {
       "kimlik": "hu-k-uzun-yurtdisi",
@@ -5081,7 +5065,23 @@
       "aciklama": "2023. évi XC. törvény 84. § (1): uzun süreli oturum kartı için son üç yılda her biri dört aydan kısa yurt dışı kalışların toplam üst sınırı.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2027-01-01"
+    },
+    {
+      "kimlik": "hu-kapanis",
+      "deger": "1 Ocak 2027",
+      "aciklama": "Macaristan misafir yatırımcı (vendégbefektető) vizesi ve oturum izninin yeni başvurulara kapandığı tarih (2026. évi CXIV. törvény 184. ve 215. § (2)).",
+      "kaynakAd": "Magyar Közlöny 2026/206: 2026. évi CXIV. törvény, 183., 184. ve 215. maddeler (29 Aralık 2026)",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2026-114-00-00",
+      "sonDogrulama": "2027-01-01"
+    },
+    {
+      "kimlik": "hu-son-basvuru",
+      "deger": "31 Aralık 2026",
+      "aciklama": "Macaristan misafir yatırımcı programında eski kurallarla incelenecek başvurunun yapılması ve harcının ödenmesi için son gün (2023. évi XC. törvény 290/A. § (1)–(2)).",
+      "kaynakAd": "Magyar Közlöny 2026/206: 2026. évi CXIV. törvény, 183., 184. ve 215. maddeler (29 Aralık 2026)",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2026-114-00-00",
+      "sonDogrulama": "2027-01-01"
     },
     {
       "kimlik": "it-k-cin-baslangic",
@@ -5165,11 +5165,11 @@
     },
     {
       "kimlik": "kdk-atina-bitis",
-      "deger": "31 Aralık 2026",
-      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki kararla bitiş tarihi (Απόφαση 225563 ΕΞ 2025, ΦΕΚ Β’ 7200/31.12.2025). Hükümet Eylül 2026’da yasağın 31 Aralık 2027’ye uzatılacağını açıkladı; yayımlanmış kararı görmedik.",
-      "kaynakAd": "ΦΕΚ Β’ 7200/31.12.2025: Απόφαση 225563 ΕΞ 2025 (metin: taxheaven.gr)",
-      "kaynakUrl": "https://www.taxheaven.gr/circulars/51775/225563-ex-12-12-2025",
-      "sonDogrulama": "2026-11-23"
+      "deger": "31 Aralık 2027",
+      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 216515 ΕΞ 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "kdk-atina-ceza",
@@ -5277,11 +5277,11 @@
     },
     {
       "kimlik": "kdk-selanik-bitis",
-      "deger": "31 Aralık 2026",
-      "aciklama": "Selanik 1. belediye topluluğunda yeni kayıt yasağının yürürlükteki bitiş tarihi; Eylül 2026’da 31 Aralık 2027’ye uzatma açıklandı. İkincil kaynak.",
-      "kaynakAd": "OT.gr: New restrictions on short-term rentals come into force in Thessaloniki",
-      "kaynakUrl": "https://www.ot.gr/2026/07/01/english-edition/new-restrictions-on-short-term-rentals-come-into-force-in-thessaloniki/",
-      "sonDogrulama": "2026-11-23"
+      "deger": "31 Aralık 2027",
+      "aciklama": "Selanik 1. belediye topluluğunda yeni kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 216515 ΕΞ 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "kim-uk-iht-7yil",
@@ -5357,11 +5357,11 @@
     },
     {
       "kimlik": "kira-atina-kisa-kira-bitis",
-      "deger": "31 Aralık 2026",
-      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 225563 ΕΞ 2025, ΦΕΚ Β' 7200/31.12.2025). Metin ikincil bir yayıncıdan okundu.",
-      "kaynakAd": "Taxheaven: Απόφαση 225563 ΕΞ 2025 (ΦΕΚ Β' 7200/31.12.2025)",
-      "kaynakUrl": "https://www.taxheaven.gr/circulars/51775/225563-ex-12-12-2025",
-      "sonDogrulama": "2026-11-23"
+      "deger": "31 Aralık 2027",
+      "aciklama": "Atina Belediyesi 1., 2. ve 3. belediye bölgelerinde Kısa Dönem Konaklama Mülkleri Siciline ilk kez kayıt yasağının yürürlükteki bitiş tarihi (Απόφαση 216515 ΕΞ 2026).",
+      "kaynakAd": "ΦΕΚ Β’ 7842/23.12.2026: Απόφαση 216515 ΕΞ 2026",
+      "kaynakUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260207842.pdf",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "kira-dubai-artis-tavan",
@@ -6165,19 +6165,19 @@
     },
     {
       "kimlik": "ov-abd-eb5",
-      "deger": "1.050.000 $",
-      "aciklama": "ABD EB-5 yatırımcı green card’ı: yeni bir ticari işletmeye asgari yatırım (15 Mart 2022 ve sonrası başvurular).",
-      "kaynakAd": "USCIS",
-      "kaynakUrl": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
-      "sonDogrulama": "2026-11-23"
+      "deger": "1.250.000 $",
+      "aciklama": "ABD EB-5: yeni bir ticari işletmeye asgari yatırım (1 Ocak 2027 ve sonrası başvurular).",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "ov-abd-eb5-hedef",
-      "deger": "800.000 $",
-      "aciklama": "ABD EB-5 yatırımcı green card’ı: hedef istihdam bölgesinde (TEA) ya da altyapı projesinde asgari yatırım.",
-      "kaynakAd": "USCIS",
-      "kaynakUrl": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
-      "sonDogrulama": "2026-11-23"
+      "deger": "937.500 $",
+      "aciklama": "ABD EB-5: hedef istihdam bölgesinde (TEA) ya da altyapı projesinde asgari yatırım (1 Ocak 2027 ve sonrası başvurular).",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "ov-dubai-mulk-sahibi-gelir",
@@ -6201,7 +6201,7 @@
       "aciklama": "Kıbrıs yatırımcı göçmenlik izni başvuru ücreti; ayrıca başvurudaki her kişi için yabancı kayıt belgesi (ARC) ücreti 70 €.",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "ov-kibris-gelir",
@@ -6209,7 +6209,7 @@
       "aciklama": "Kıbrıs yatırımcı göçmenlik izni: başvuranın kanıtlaması gereken yıllık güvenceli kişisel gelir; konut yolunda gelir yurt dışından gelmeli.",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "ov-kibris-gelir-cocuk",
@@ -6217,7 +6217,7 @@
       "aciklama": "Kıbrıs yatırımcı göçmenlik izni: her bakmakla yükümlü reşit olmayan çocuk için yıllık gelir şartına eklenen tutar.",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "ov-kibris-gelir-es",
@@ -6225,7 +6225,7 @@
       "aciklama": "Kıbrıs yatırımcı göçmenlik izni: eş için yıllık gelir şartına eklenen tutar.",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "ov-kibris-yatirim",
@@ -6233,7 +6233,7 @@
       "aciklama": "Kıbrıs Cumhuriyeti, Regulation 6(2) hızlandırılmış göçmenlik izni (kalıcı oturum): geliştiriciden ilk satış konut ya da diğer gayrimenkul alımında asgari tutar, KDV hariç (4. revizyon, 2 Mayıs 2023).",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "ov-letonya-eski-esik",
@@ -6262,7 +6262,7 @@
     {
       "kimlik": "ov-macaristan-bagis",
       "deger": "1.000.000 €",
-      "aciklama": "Macaristan misafir yatırımcı izni: kamu yararına vakıfça yönetilen bir yükseköğretim kurumuna asgari bağış (diğer seçenek).",
+      "aciklama": "1 Ocak 2027’de kapanan programın kuralı (31 Aralık 2026’da yürürlükteki metin). Macaristan misafir yatırımcı izni: kamu yararına vakıfça yönetilen bir yükseköğretim kurumuna asgari bağış (diğer seçenek).",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-23"
@@ -6270,7 +6270,7 @@
     {
       "kimlik": "ov-macaristan-fon",
       "deger": "250.000 €",
-      "aciklama": "Macaristan vendégbefektető (misafir yatırımcı) izni: Macar Merkez Bankası’na kayıtlı bir gayrimenkul fonunun yatırım belgelerine asgari yatırım (2023. évi XC. törvény 16. § (3), 1 Ekim 2026 itibarıyla yürürlükteki metin). Doğrudan konut alımı seçenekler arasında yok.",
+      "aciklama": "1 Ocak 2027’de kapanan programın kuralı (31 Aralık 2026’da yürürlükteki metin). Macaristan vendégbefektető (misafir yatırımcı) izni: Macar Merkez Bankası’na kayıtlı bir gayrimenkul fonunun yatırım belgelerine asgari yatırım (2023. évi XC. törvény 16. § (3), 1 Ekim 2026 itibarıyla yürürlükteki metin). Doğrudan konut alımı seçenekler arasında yok.",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
       "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-23"
@@ -6366,17 +6366,17 @@
     {
       "kimlik": "ov-yanit-hu-izin-sure",
       "deger": "10 yıl",
-      "aciklama": "Macaristan misafir yatırımcı oturum izninin (vendégbefektetői tartózkodási engedély) azami geçerlilik süresi; yalnızca aynı amaçla en fazla on yıl daha uzatılabilir (2023. évi XC. törvény 17. § (6)).",
+      "aciklama": "Macaristan misafir yatırımcı oturum izninin azami geçerlilik süresi. Program 1 Ocak 2027’de kapandı; izin artık uzatılamaz (2023. évi XC. törvény 290/A. §).",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
-      "kaynakUrl": "https://njt.hu/jogszabaly/2023-90-00-00",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-24"
     },
     {
       "kimlik": "ov-yanit-hu-vize-sure",
       "deger": "6 ay",
-      "aciklama": "Macaristan misafir yatırımcı vizesinin (vendégbefektetői vízum) geçerlilik süresi (2023. évi XC. törvény 16. § (5)).",
+      "aciklama": "1 Ocak 2027’de kapanan programın kuralı (31 Aralık 2026’da yürürlükteki metin). Macaristan misafir yatırımcı vizesinin (vendégbefektetői vízum) geçerlilik süresi (2023. évi XC. törvény 16. § (5)).",
       "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
-      "kaynakUrl": "https://njt.hu/jogszabaly/2023-90-00-00",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
       "sonDogrulama": "2026-11-24"
     },
     {
@@ -7321,7 +7321,7 @@
       "aciklama": "Register your rental property (özel kiralık konut veri tabanı) hizmetinde bölgesel kaydın başladığı tarih; ilk bölge West Midlands.",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-ceza",
@@ -7329,7 +7329,7 @@
       "aciklama": "Ev sahibinin kendisini ve mülkünü Register your rental property hizmetine kaydetmemesi hâlinde para cezası üst sınırı.",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-ceza-agir",
@@ -7337,7 +7337,7 @@
       "aciklama": "Kayıtta bilerek ya da pervasızca yanlış bilgi verme ve süren ya da tekrarlanan ihlaller için para cezası üst sınırı.",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-ilk-bolge-son",
@@ -7345,7 +7345,15 @@
       "aciklama": "İlk kayıt bölgesi West Midlands’te mülklerin kaydedilmesi gereken son gün (her bölgeye 3 aylık pencere).",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-btl-kayit-londra",
+      "deger": "15 Temmuz – 14 Ekim 2027",
+      "aciklama": "Register your rental property hizmetinde Londra için kayıt penceresi (sekizinci bölge; her bölgeye üç aylık pencere, pencere başlamadan da kayıt yapılabilir).",
+      "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
+      "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-son-bolge",
@@ -7353,7 +7361,7 @@
       "aciklama": "Son kayıt bölgesi South West’in kayıt penceresinin bittiği gün (15 Ağustos – 14 Kasım 2027).",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-ucret",
@@ -7361,7 +7369,7 @@
       "aciklama": "Register your rental property hizmetinde mülk başına yıllık ücret; KDV’ye tabi değil. Ev sahibi kaydı ücretsiz.",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kayit-ucret-baslangic",
@@ -7369,7 +7377,7 @@
       "aciklama": "Kayıt ücretinin tam olarak işlemeye başladığı tarih; öncesindeki günler ücretten düşülür (15 Aralık 2026 kaydında ilk dönem 5,34 £).",
       "kaynakAd": "GOV.UK: Register your rental property service – guidance for landlords (29 Ekim 2026)",
       "kaynakUrl": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-      "sonDogrulama": "2026-11-24"
+      "sonDogrulama": "2026-12-21"
     },
     {
       "kimlik": "uk-btl-kira-artis-bildirim",
@@ -9124,6 +9132,582 @@
       "sonDogrulama": "2026-11-23"
     },
     {
+      "kimlik": "uk-ucuz-daire-fiyat-hull",
+      "deger": "77.000 £",
+      "aciklama": "Kingston upon Hull’da daire (flats and maisonettes) ortalama fiyatı, Ekim 2026 (bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-hartlepool",
+      "deger": "140.517 £",
+      "aciklama": "Hartlepool yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-hull",
+      "deger": "133.803 £",
+      "aciklama": "Kingston upon Hull yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-hull-yillik",
+      "deger": "%2,0",
+      "aciklama": "Kingston upon Hull ortalama konut fiyatının Ekim 2026’ya kadarki 12 aylık değişimi (131.158 £ → 133.803 £, geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-ingiltere",
+      "deger": "292.415 £",
+      "aciklama": "İngiltere (England) ortalama konut fiyatı, Ekim 2026 (12 ayda %0,6 artış, geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index summary, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-summary-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-kuzeydogu",
+      "deger": "168.230 £",
+      "aciklama": "Kuzeydoğu İngiltere (North East) ortalama konut fiyatı, Ekim 2026 (12 ayda %4,9 artış, geçici); İngiltere bölgeleri arasında en düşük.",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index summary, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-summary-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-liverpool",
+      "deger": "188.655 £",
+      "aciklama": "Liverpool yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-londra",
+      "deger": "536.220 £",
+      "aciklama": "Londra ortalama konut fiyatı, Ekim 2026 (12 ayda %3,8 düşüş, geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index summary, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-summary-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-manchester",
+      "deger": "251.900 £",
+      "aciklama": "Manchester yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-middlesbrough",
+      "deger": "138.071 £",
+      "aciklama": "Middlesbrough yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-newcastle",
+      "deger": "213.968 £",
+      "aciklama": "Newcastle upon Tyne yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-fiyat-sunderland",
+      "deger": "148.990 £",
+      "aciklama": "Sunderland yerel yönetim bölgesi ortalama konut fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-ikinci-el-kuzeydogu",
+      "deger": "162.303 £",
+      "aciklama": "Kuzeydoğu İngiltere yeniden satılan mevcut konut ortalama fiyatı, Ağustos 2026.",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-kat1-ozel-kira",
+      "deger": "%10",
+      "aciklama": "İngiltere’de (England) 2024’te HHSRS Kategori 1 tehlike (en ağır sağlık ve güvenlik riski) bulunan özel kiralık konut payı; sosyal kiralıkta %5.",
+      "kaynakAd": "MHCLG: English Housing Survey 2024 to 2025, Chapter 1: housing quality",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-housing-quality-and-energy-efficiency/chapter-1-housing-quality",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-kira-hull",
+      "deger": "700 £",
+      "aciklama": "Kingston upon Hull ortalama aylık özel kira, Kasım 2026 (Kasım 2025’te 659 £).",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-kira-hull-yillik",
+      "deger": "%6,3",
+      "aciklama": "Kingston upon Hull ortalama aylık özel kirasının Kasım 2026’ya kadarki 12 aylık değişimi.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-kira-ingiltere",
+      "deger": "1.476 £",
+      "aciklama": "İngiltere (England) ortalama aylık özel kira, Kasım 2026 (12 ayda %3,8 artış, geçici).",
+      "kaynakAd": "ONS: Private rent and house prices, UK – December 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-80",
+      "deger": "80 yıl",
+      "aciklama": "GOV.UK: lease süresinden 80 yıl ya da daha az kaldığında uzatma maliyeti belirgin biçimde artar.",
+      "kaynakAd": "GOV.UK: Leasehold property",
+      "kaynakUrl": "https://www.gov.uk/leasehold-property/print",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-adet",
+      "deger": "4,90 milyon",
+      "aciklama": "İngiltere'de (England) 2024-25'te tahmini leasehold konut sayısı (güven aralığı 4,71–5,10 milyon); konut stokunun %20'si.",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-kuzeybati",
+      "deger": "%30",
+      "aciklama": "Kuzeybatı İngiltere'de (North West) konut stokunun leasehold payı, 2024-25; Londra'dan sonra ikinci.",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-kuzeybati-ev",
+      "deger": "%70",
+      "aciklama": "Kuzeybatı İngiltere'de leasehold konutların ev (daire olmayan) payı, 2024-25; Londra'da bu pay %6.",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-londra",
+      "deger": "%39",
+      "aciklama": "Londra'da konut stokunun leasehold payı, 2024-25; bölgeler arasında en yüksek, büyük ölçüde daire sayısından.",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-ozel-kira",
+      "deger": "%41",
+      "aciklama": "İngiltere'de (England) özel kiralık konutların leasehold payı, 2024-25 (2022-23'te %37).",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-lease-pay",
+      "deger": "%20",
+      "aciklama": "İngiltere'de (England) konut stokunda leasehold payı, 2024-25.",
+      "kaynakAd": "MHCLG: Leasehold dwellings, 2024 to 2025 (21 Mayıs 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/leasehold-dwellings-2024-to-2025/leasehold-dwellings-2024-to-2025",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-bos-hull",
+      "deger": "347 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): yarım aylık boşluk = yıllık brüt kira × 0,5 ÷ 12. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-brut-kira-hull",
+      "deger": "8.316 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): yıllık brüt kira = aylık kira × 12. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-hartlepool",
+      "deger": "110.000 £",
+      "aciklama": "Hartlepool'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Hartlepool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000001/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-hull",
+      "deger": "124.000 £",
+      "aciklama": "Kingston upon Hull'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-liverpool",
+      "deger": "179.000 £",
+      "aciklama": "Liverpool'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-manchester",
+      "deger": "254.000 £",
+      "aciklama": "Manchester'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-middlesbrough",
+      "deger": "108.000 £",
+      "aciklama": "Middlesbrough'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Middlesbrough (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000002/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-newcastle",
+      "deger": "214.000 £",
+      "aciklama": "Newcastle upon Tyne'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Newcastle upon Tyne (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-fiyat-sunderland",
+      "deger": "129.000 £",
+      "aciklama": "Sunderland'da sıra ev (terraced) ortalama fiyatı, Ekim 2026 (ONS yerel sayfasında bine yuvarlanmış, geçici).",
+      "kaynakAd": "ONS: Housing prices in Sunderland (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000024/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-gider-hull",
+      "deger": "1.195 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): gider = tahsil edilen kiranın %15’i. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-ingiltere",
+      "deger": "245.443 £",
+      "aciklama": "İngiltere (England) sıra ev (terraced) ortalama fiyatı, Ekim 2026 (geçici).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-hartlepool",
+      "deger": "568 £",
+      "aciklama": "Hartlepool'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Hartlepool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000001/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-hull",
+      "deger": "693 £",
+      "aciklama": "Kingston upon Hull'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-liverpool",
+      "deger": "927 £",
+      "aciklama": "Liverpool'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-manchester",
+      "deger": "1.426 £",
+      "aciklama": "Manchester'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-middlesbrough",
+      "deger": "708 £",
+      "aciklama": "Middlesbrough'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Middlesbrough (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000002/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-newcastle",
+      "deger": "1.310 £",
+      "aciklama": "Newcastle upon Tyne'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Newcastle upon Tyne (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-kira-sunderland",
+      "deger": "735 £",
+      "aciklama": "Sunderland'da sıra evde ortalama aylık özel kira, Kasım 2026.",
+      "kaynakAd": "ONS: Housing prices in Sunderland (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000024/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-kira-hull",
+      "deger": "6.774 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): yıllık net kira (vergiden önce) = 8.316 − 347 boşluk − 1.195 gider. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-hartlepool",
+      "deger": "%5,0",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Hartlepool sıra ev ortalama aylık kirası 568 £ (Kasım 2026) ve sıra ev ortalama fiyatı 110.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Hartlepool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000001/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-hull",
+      "deger": "%5,5",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-liverpool",
+      "deger": "%5,1",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Liverpool sıra ev ortalama aylık kirası 927 £ (Kasım 2026) ve sıra ev ortalama fiyatı 179.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-manchester",
+      "deger": "%5,5",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Manchester sıra ev ortalama aylık kirası 1.426 £ (Kasım 2026) ve sıra ev ortalama fiyatı 254.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-middlesbrough",
+      "deger": "%6,4",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Middlesbrough sıra ev ortalama aylık kirası 708 £ (Kasım 2026) ve sıra ev ortalama fiyatı 108.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Middlesbrough (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000002/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-newcastle",
+      "deger": "%6,0",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Newcastle upon Tyne sıra ev ortalama aylık kirası 1.310 £ (Kasım 2026) ve sıra ev ortalama fiyatı 214.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Newcastle upon Tyne (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-oran-sunderland",
+      "deger": "%5,6",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahmini net kira getirisi (vergiden önce) = yıllık net kira ÷ sıra ev fiyatı × 100. Girdiler: Sunderland sıra ev ortalama aylık kirası 735 £ (Kasım 2026) ve sıra ev ortalama fiyatı 129.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Sunderland (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000024/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-sabit-kira-hull",
+      "deger": "5.774 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): yıllık net kira − 1.000 £ örnek sabit gider. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-sabit-oran-hull",
+      "deger": "%4,7",
+      "aciklama": "Türetilmiş (bizim hesabımız): net getiri, ayrıca yılda 1.000 £ örnek sabit gider düşülerek = (6.774 − 1.000) ÷ sıra ev fiyatı × 100. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-sabit-oran-liverpool",
+      "deger": "%4,5",
+      "aciklama": "Türetilmiş (bizim hesabımız): net getiri, ayrıca yılda 1.000 £ örnek sabit gider düşülerek = (9.061 − 1.000) ÷ sıra ev fiyatı × 100. Girdiler: Liverpool sıra ev ortalama aylık kirası 927 £ (Kasım 2026) ve sıra ev ortalama fiyatı 179.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-sabit-oran-manchester",
+      "deger": "%5,1",
+      "aciklama": "Türetilmiş (bizim hesabımız): net getiri, ayrıca yılda 1.000 £ örnek sabit gider düşülerek = (13.939 − 1.000) ÷ sıra ev fiyatı × 100. Girdiler: Manchester sıra ev ortalama aylık kirası 1.426 £ (Kasım 2026) ve sıra ev ortalama fiyatı 254.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-net-sabit-oran-newcastle",
+      "deger": "%5,5",
+      "aciklama": "Türetilmiş (bizim hesabımız): net getiri, ayrıca yılda 1.000 £ örnek sabit gider düşülerek = (12.805 − 1.000) ÷ sıra ev fiyatı × 100. Girdiler: Newcastle upon Tyne sıra ev ortalama aylık kirası 1.310 £ (Kasım 2026) ve sıra ev ortalama fiyatı 214.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Newcastle upon Tyne (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-hartlepool",
+      "deger": "%6,2",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Hartlepool sıra ev ortalama aylık kirası 568 £ (Kasım 2026) ve sıra ev ortalama fiyatı 110.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Hartlepool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000001/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-hull",
+      "deger": "%6,7",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-liverpool",
+      "deger": "%6,2",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Liverpool sıra ev ortalama aylık kirası 927 £ (Kasım 2026) ve sıra ev ortalama fiyatı 179.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-manchester",
+      "deger": "%6,7",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Manchester sıra ev ortalama aylık kirası 1.426 £ (Kasım 2026) ve sıra ev ortalama fiyatı 254.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-middlesbrough",
+      "deger": "%7,9",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Middlesbrough sıra ev ortalama aylık kirası 708 £ (Kasım 2026) ve sıra ev ortalama fiyatı 108.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Middlesbrough (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000002/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-newcastle",
+      "deger": "%7,3",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Newcastle upon Tyne sıra ev ortalama aylık kirası 1.310 £ (Kasım 2026) ve sıra ev ortalama fiyatı 214.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Newcastle upon Tyne (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-oran-sunderland",
+      "deger": "%6,8",
+      "aciklama": "Türetilmiş (bizim hesabımız): brüt kira getirisi = yıllık brüt kira ÷ sıra ev fiyatı × 100. Girdiler: Sunderland sıra ev ortalama aylık kirası 735 £ (Kasım 2026) ve sıra ev ortalama fiyatı 129.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Sunderland (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000024/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-sabit-puan-hull",
+      "deger": "0,8 puan",
+      "aciklama": "Türetilmiş (bizim hesabımız): yılda 1.000 £ sabit giderin getiriden götürdüğü pay = 1.000 ÷ sıra ev fiyatı × 100. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-sabit-puan-liverpool",
+      "deger": "0,6 puan",
+      "aciklama": "Türetilmiş (bizim hesabımız): yılda 1.000 £ sabit giderin getiriden götürdüğü pay = 1.000 ÷ sıra ev fiyatı × 100. Girdiler: Liverpool sıra ev ortalama aylık kirası 927 £ (Kasım 2026) ve sıra ev ortalama fiyatı 179.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Liverpool (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000012/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-sabit-puan-manchester",
+      "deger": "0,4 puan",
+      "aciklama": "Türetilmiş (bizim hesabımız): yılda 1.000 £ sabit giderin getiriden götürdüğü pay = 1.000 ÷ sıra ev fiyatı × 100. Girdiler: Manchester sıra ev ortalama aylık kirası 1.426 £ (Kasım 2026) ve sıra ev ortalama fiyatı 254.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Manchester (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000003/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-sabit-puan-middlesbrough",
+      "deger": "0,9 puan",
+      "aciklama": "Türetilmiş (bizim hesabımız): yılda 1.000 £ sabit giderin getiriden götürdüğü pay = 1.000 ÷ sıra ev fiyatı × 100. Girdiler: Middlesbrough sıra ev ortalama aylık kirası 708 £ (Kasım 2026) ve sıra ev ortalama fiyatı 108.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Middlesbrough (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000002/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-sira-tahsil-hull",
+      "deger": "7.969 £",
+      "aciklama": "Türetilmiş (bizim hesabımız): tahsil edilen kira = yıllık brüt kira − boşluk. Girdiler: Kingston upon Hull sıra ev ortalama aylık kirası 693 £ (Kasım 2026) ve sıra ev ortalama fiyatı 124.000 £ (Ekim 2026). Varsayım: yılda yarım ay boşluk, tahsil edilen kiranın %15'i gider; vergi ve kredi hariç.",
+      "kaynakAd": "ONS: Housing prices in Kingston upon Hull (16 Aralık 2026)",
+      "kaynakUrl": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000010/",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-standart-alti-kuzeydogu",
+      "deger": "%14",
+      "aciklama": "Kuzeydoğu İngiltere'de 2024'te Decent Homes Standard'ı karşılamayan özel kiralık konut payı; çoğu bölgeden düşük.",
+      "kaynakAd": "MHCLG: English Housing Survey 2024 to 2025, Chapter 1: housing quality (29 Ocak 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-housing-quality-and-energy-efficiency/chapter-1-housing-quality",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-standart-alti-londra",
+      "deger": "%17",
+      "aciklama": "Londra'da 2024'te Decent Homes Standard'ı karşılamayan özel kiralık konut payı.",
+      "kaynakAd": "MHCLG: English Housing Survey 2024 to 2025, Chapter 1: housing quality (29 Ocak 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-housing-quality-and-energy-efficiency/chapter-1-housing-quality",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-standart-alti-ozel-kira",
+      "deger": "%22",
+      "aciklama": "İngiltere'de (England) 2024'te Decent Homes Standard'ı karşılamayan özel kiralık konut payı; konut türleri (tenure) arasında en yüksek. Tüm stokta %15.",
+      "kaynakAd": "MHCLG: English Housing Survey 2024 to 2025, Chapter 1: housing quality (29 Ocak 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-housing-quality-and-energy-efficiency/chapter-1-housing-quality",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-yeni-yapi-fark-kuzeydogu",
+      "deger": "%83,6",
+      "aciklama": "Türetilmiş (bizim hesabımız): Kuzeydoğu yeni yapı ortalamasının (298.000 £) mevcut konut ortalamasına (162.303 £) göre farkı, Ağustos 2026.",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
+      "kimlik": "uk-ucuz-yeni-yapi-kuzeydogu",
+      "deger": "298.000 £",
+      "aciklama": "Kuzeydoğu İngiltere yeni yapı (new build) ortalama fiyatı, Ağustos 2026 (yeni yapı verisi iki ay geriden yayımlanır).",
+      "kaynakAd": "HM Land Registry ve ONS: UK House Price Index England, Ekim 2026 (16 Aralık 2026)",
+      "kaynakUrl": "https://www.gov.uk/government/statistics/uk-house-price-index-for-october-2026/uk-house-price-index-england-october-2026",
+      "sonDogrulama": "2026-12-21"
+    },
+    {
       "kimlik": "uk-yanit-btl-icr",
       "deger": "%125",
       "aciklama": "PRA'ya göre kiraya vermek için verilen konut kredisinde (buy-to-let) beklenen aylık kiranın faiz ödemesine oranı için sektör standardı asgari eşik (SS13/16, paragraf 2.7).",
@@ -10077,35 +10661,291 @@
     },
     {
       "kimlik": "us-eb5-standart",
+      "deger": "1.250.000 $",
+      "aciklama": "EB-5 standart asgari yatırım, 1 Ocak 2027 ve sonrasında yapılan başvurular. USCIS’in 28 Aralık 2026 tarihli bildirimi; 1 Ocak 2027 ile 31 Aralık 2031 arasında uygulanır.",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
+    },
+    {
+      "kimlik": "us-eb5-standart-2026",
       "deger": "1.050.000 $",
-      "aciklama": "EB-5 yatırımcı göçmen programında 15 Mart 2022 ve sonrasında yapılan başvurular için standart asgari yatırım (EB-5 Reform and Integrity Act). 1 Ocak 2027 ve sonrasındaki başvurular için enflasyona göre güncellenecek.",
-      "kaynakAd": "USCIS: About the EB-5 Visa Classification",
-      "kaynakUrl": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
-      "sonDogrulama": "2026-11-23"
+      "aciklama": "EB-5 standart asgari yatırım, 15 Mart 2022 ile 31 Aralık 2026 arasında yapılan başvurular.",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "us-eb5-tea",
+      "deger": "937.500 $",
+      "aciklama": "EB-5 asgari yatırım, hedeflenmiş istihdam bölgesi ve altyapı projeleri, 1 Ocak 2027 ve sonrasında yapılan başvurular. USCIS’in 28 Aralık 2026 tarihli bildirimi; 1 Ocak 2027 ile 31 Aralık 2031 arasında uygulanır.",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
+    },
+    {
+      "kimlik": "us-eb5-tea-2026",
       "deger": "800.000 $",
-      "aciklama": "EB-5 programında hedeflenmiş istihdam bölgesi (TEA) ve altyapı projeleri için asgari yatırım (15 Mart 2022 ve sonrası başvurular). 1 Ocak 2027 ve sonrasındaki başvurular için enflasyona göre güncellenecek.",
-      "kaynakAd": "USCIS: About the EB-5 Visa Classification",
-      "kaynakUrl": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
-      "sonDogrulama": "2026-11-23"
+      "aciklama": "EB-5 hedeflenmiş istihdam bölgesi ve altyapı projeleri, 15 Mart 2022 ile 31 Aralık 2026 arasında yapılan başvurular.",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
+    },
+    {
+      "kimlik": "us-eyalet-deger-kat",
+      "deger": "yaklaşık 5,1 kat",
+      "aciklama": "Türetilmiş: en pahalı eyalet Hawaii’nin medyan konut değerinin (901.500 $) en ucuz eyalet Batı Virginia’nınkine (176.300 $) oranı, 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-ak",
+      "deger": "+%8,2",
+      "aciklama": "Alaska: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-artan",
+      "deger": "48 eyalet",
+      "aciklama": "FHFA: 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine konut fiyatlarının arttığı eyalet sayısı.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-ca",
+      "deger": "+%0,6",
+      "aciklama": "Kaliforniya: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-dc",
+      "deger": "−%4,2",
+      "aciklama": "Washington DC: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-donem",
+      "deger": "2026’nın üçüncü çeyreği",
+      "aciklama": "FHFA çeyreklik fiyat endeksinin son dönemi (24 Kasım 2026’da yayımlandı; sonraki çeyreklik rapor 23 Şubat 2027).",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-fl",
+      "deger": "+%2,1",
+      "aciklama": "Florida: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-hi",
+      "deger": "+%0,4",
+      "aciklama": "Hawaii: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-ma",
+      "deger": "+%3,0",
+      "aciklama": "Massachusetts: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-mi",
+      "deger": "+%3,3",
+      "aciklama": "Michigan: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-ms",
+      "deger": "+%0,7",
+      "aciklama": "Mississippi: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-ny",
+      "deger": "+%4,7",
+      "aciklama": "New York eyaleti: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-oh",
+      "deger": "+%3,6",
+      "aciklama": "Ohio: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-or",
+      "deger": "−%0,1",
+      "aciklama": "Oregon: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-tx",
+      "deger": "+%1,4",
+      "aciklama": "Teksas: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-14"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-us",
+      "deger": "+%2,5",
+      "aciklama": "ABD geneli: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-wa",
+      "deger": "−%0,4",
+      "aciklama": "Washington eyaleti: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-fhfa-wv",
+      "deger": "+%4,6",
+      "aciklama": "Batı Virginia: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi.",
+      "kaynakAd": "FHFA: House Price Index Quarterly Report, 2026Q3 (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-hi-deger",
+      "deger": "901.500 $",
+      "aciklama": "Hawaii: sahibinin oturduğu konutların medyan değeri (sahibinin beyanı), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-hi-kaba-oran",
+      "deger": "%2,7",
+      "aciklama": "Türetilmiş: Hawaii medyan aylık brüt kirasının 12 katının medyan konut değerine oranı (2.009 $ × 12 / 901.500 $), 2025. Getiri değildir.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-hi-kira",
+      "deger": "2.009 $",
+      "aciklama": "Hawaii: medyan aylık brüt kira (faturalar dahil), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-kira-kat",
+      "deger": "yaklaşık 2,3 kat",
+      "aciklama": "Türetilmiş: en yüksek medyan brüt kiralı eyalet Kaliforniya’nın kirasının (2.160 $) en düşük Batı Virginia’nınkine (921 $) oranı, 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-ma-deger",
+      "deger": "626.900 $",
+      "aciklama": "Massachusetts: sahibinin oturduğu konutların medyan değeri (sahibinin beyanı), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-ma-kira",
+      "deger": "1.962 $",
+      "aciklama": "Massachusetts: medyan aylık brüt kira (faturalar dahil), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-ms-deger",
+      "deger": "192.700 $",
+      "aciklama": "Mississippi: sahibinin oturduğu konutların medyan değeri (sahibinin beyanı), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-ms-kira",
+      "deger": "1.033 $",
+      "aciklama": "Mississippi: medyan aylık brüt kira (faturalar dahil), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-ust-sayi",
+      "deger": "21 eyalet ve Washington DC",
+      "aciklama": "Türetilmiş: 2025 ACS’de medyan konut değeri ABD medyanının (371.100 $) üstünde kalan eyaletler (Porto Riko hariç).",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-wv-deger",
+      "deger": "176.300 $",
+      "aciklama": "Batı Virginia: sahibinin oturduğu konutların medyan değeri (sahibinin beyanı), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25077 (Median Value)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-wv-kaba-oran",
+      "deger": "%6,3",
+      "aciklama": "Türetilmiş: Batı Virginia medyan aylık brüt kirasının 12 katının medyan konut değerine oranı (921 $ × 12 / 176.300 $), 2025. Getiri değildir.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
+    },
+    {
+      "kimlik": "us-eyalet-wv-kira",
+      "deger": "921 $",
+      "aciklama": "Batı Virginia: medyan aylık brüt kira (faturalar dahil), 2025.",
+      "kaynakAd": "U.S. Census Bureau: 2025 ACS 1-Year, Table B25064 (Median Gross Rent)",
+      "kaynakUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "sonDogrulama": "2026-12-07"
     },
     {
       "kimlik": "us-faiz-30",
-      "deger": "%7,28",
-      "aciklama": "Freddie Mac haftalık anketinde 30 yıllık sabit faizli konut kredisinin ortalaması (19 Kasım 2026). Anket, %20 peşinatlı, kredi notu iyi alıcıların oturmak için aldığı tek konutlara verilen kredilere dayanır.",
+      "deger": "%7,21",
+      "aciklama": "Freddie Mac haftalık anketinde 30 yıllık sabit faizli konut kredisinin ortalaması (24 Aralık 2026). Anket, %20 peşinatlı, kredi notu iyi alıcıların oturmak için aldığı tek konutlara verilen kredilere dayanır.",
       "kaynakAd": "Freddie Mac: Primary Mortgage Market Survey (PMMS)",
       "kaynakUrl": "https://www.freddiemac.com/pmms",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "us-faiz-tarih",
-      "deger": "19 Kasım 2026",
+      "deger": "24 Aralık 2026",
       "aciklama": "us-faiz-30 verisinin tarihi.",
       "kaynakAd": "Freddie Mac: Primary Mortgage Market Survey (PMMS)",
       "kaynakUrl": "https://www.freddiemac.com/pmms",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "us-fk-acs-donem",
@@ -10133,19 +10973,19 @@
     },
     {
       "kimlik": "us-fk-baltimore-fhfa-5yil",
-      "deger": "+%26,4",
-      "aciklama": "Baltimore-Columbia-Towson metro alanı: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%23,0",
+      "aciklama": "Baltimore-Columbia-Towson metro alanı: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-baltimore-fhfa-yil",
-      "deger": "+%2,1",
-      "aciklama": "Baltimore-Columbia-Towson metro alanı: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%1,5",
+      "aciklama": "Baltimore-Columbia-Towson metro alanı: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-baltimore-fmr-2",
@@ -10197,11 +11037,11 @@
     },
     {
       "kimlik": "us-fk-ca-fhfa-yil",
-      "deger": "−%0,2",
-      "aciklama": "Kaliforniya: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%0,6",
+      "aciklama": "Kaliforniya: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-ca-kira",
@@ -10237,19 +11077,19 @@
     },
     {
       "kimlik": "us-fk-cleveland-fhfa-5yil",
-      "deger": "+%42,1",
-      "aciklama": "Cleveland metro alanı: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%39,7",
+      "aciklama": "Cleveland metro alanı: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-cleveland-fhfa-yil",
-      "deger": "+%5,2",
-      "aciklama": "Cleveland metro alanı: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%4,5",
+      "aciklama": "Cleveland metro alanı: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-cleveland-fmr-2",
@@ -10301,11 +11141,11 @@
     },
     {
       "kimlik": "us-fk-dc-fhfa-yil",
-      "deger": "+%1,7",
-      "aciklama": "Washington DC: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "−%4,2",
+      "aciklama": "Washington DC: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-dc-kira",
@@ -10333,19 +11173,19 @@
     },
     {
       "kimlik": "us-fk-dcm-fhfa-5yil",
-      "deger": "+%7,1",
-      "aciklama": "Washington DC-MD metro alt bölgesi: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%4,3",
+      "aciklama": "Washington DC-MD metro alt bölgesi: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-dcm-fhfa-yil",
-      "deger": "−%1,0",
-      "aciklama": "Washington DC-MD metro alt bölgesi: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "−%4,9",
+      "aciklama": "Washington DC-MD metro alt bölgesi: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-dcm-fmr-2",
@@ -10381,19 +11221,19 @@
     },
     {
       "kimlik": "us-fk-detroit-fhfa-5yil",
-      "deger": "+%39,7",
-      "aciklama": "Detroit-Dearborn-Livonia metro alt bölgesi (Wayne County): FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%33,6",
+      "aciklama": "Detroit-Dearborn-Livonia metro alt bölgesi (Wayne County): FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-detroit-fhfa-yil",
-      "deger": "+%4,9",
-      "aciklama": "Detroit-Dearborn-Livonia metro alt bölgesi (Wayne County): FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%3,0",
+      "aciklama": "Detroit-Dearborn-Livonia metro alt bölgesi (Wayne County): FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-detroit-fmr-2",
@@ -10428,20 +11268,52 @@
       "sonDogrulama": "2026-11-23"
     },
     {
+      "kimlik": "us-fk-fhfa-ceyrek",
+      "deger": "%0,7",
+      "aciklama": "ABD geneli: FHFA satın alma endeksinin (mevsimsellikten arındırılmış) 2026’nın ikinci çeyreğinden üçüncü çeyreğine değişimi.",
+      "kaynakAd": "Federal Housing Finance Agency (FHFA)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
+    },
+    {
       "kimlik": "us-fk-fhfa-donem",
-      "deger": "2026’nın ikinci çeyreği",
-      "aciklama": "FHFA çeyreklik endeks verilerinin son dönemi (25 Ağustos 2026’da yayımlandı). Üçüncü çeyrek verisi 24 Kasım 2026’da yayımlanacak.",
-      "kaynakAd": "FHFA: U.S. House Prices Rise 2.1 Percent Year over Year (25 Ağustos 2026)",
-      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.1-percent-year-over-year-up-0.3-percent-quarter-over-quarter",
-      "sonDogrulama": "2026-11-23"
+      "deger": "2026’nın üçüncü çeyreği",
+      "aciklama": "FHFA çeyreklik endeks verilerinin son dönemi (24 Kasım 2026’da yayımlandı). 2026’nın dördüncü çeyreğini kapsayan çeyreklik rapor 23 Şubat 2027’de yayımlanacak.",
+      "kaynakAd": "FHFA: U.S. House Prices Rise 2.5 Percent Year over Year (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
+    },
+    {
+      "kimlik": "us-fk-fhfa-ma-bolum",
+      "deger": "%4,9",
+      "aciklama": "Orta Atlantik (Middle Atlantic: New York, New Jersey, Pennsylvania) Census bölümü: 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine fiyat artışı; dokuz bölümün en güçlüsü.",
+      "kaynakAd": "Federal Housing Finance Agency (FHFA)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
+    },
+    {
+      "kimlik": "us-fk-fhfa-pac-bolum",
+      "deger": "%0,5",
+      "aciklama": "Pasifik (Pacific: Kaliforniya, Oregon, Washington, Alaska, Hawaii) Census bölümü: 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine fiyat artışı; dokuz bölümün en zayıfı (bölüm endeksinden hesaplanarak teyit edildi).",
+      "kaynakAd": "Federal Housing Finance Agency (FHFA)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
+    },
+    {
+      "kimlik": "us-fk-fhfa-sonraki-ceyrek",
+      "deger": "23 Şubat 2027",
+      "aciklama": "FHFA’nın 2026’nın dördüncü çeyreğini ve Aralık 2026 aylık verisini içeren bir sonraki çeyreklik HPI raporunun yayım tarihi (24 Kasım 2026 bülteninde duyuruldu).",
+      "kaynakAd": "Federal Housing Finance Agency (FHFA)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-fhfa-us",
-      "deger": "%2,1",
-      "aciklama": "ABD’de konut fiyatlarının 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine yıllık değişimi (FHFA HPI, mevsimsellikten arındırılmış, yalnızca alım işlemleri).",
-      "kaynakAd": "FHFA: U.S. House Prices Rise 2.1 Percent Year over Year (25 Ağustos 2026)",
-      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.1-percent-year-over-year-up-0.3-percent-quarter-over-quarter",
-      "sonDogrulama": "2026-11-23"
+      "deger": "%2,5",
+      "aciklama": "ABD’de konut fiyatlarının 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine yıllık değişimi (FHFA HPI, mevsimsellikten arındırılmış, yalnızca alım işlemleri). Çeyreklik değişim %0,7.",
+      "kaynakAd": "FHFA: U.S. House Prices Rise 2.5 Percent Year over Year (24 Kasım 2026)",
+      "kaynakUrl": "https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter",
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-fl-bosluk",
@@ -10461,11 +11333,11 @@
     },
     {
       "kimlik": "us-fk-fl-fhfa-yil",
-      "deger": "+%1,0",
-      "aciklama": "Florida: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%2,1",
+      "aciklama": "Florida: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-fl-kira",
@@ -10501,19 +11373,19 @@
     },
     {
       "kimlik": "us-fk-houston-fhfa-5yil",
-      "deger": "+%22,8",
-      "aciklama": "Houston-Pasadena-The Woodlands metro alanı: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%19,4",
+      "aciklama": "Houston-Pasadena-The Woodlands metro alanı: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-houston-fhfa-yil",
-      "deger": "+%0,2",
-      "aciklama": "Houston-Pasadena-The Woodlands metro alanı: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "%0,0",
+      "aciklama": "Houston-Pasadena-The Woodlands metro alanı: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-houston-fmr-2",
@@ -10565,11 +11437,11 @@
     },
     {
       "kimlik": "us-fk-md-fhfa-yil",
-      "deger": "+%1,0",
-      "aciklama": "Maryland: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%1,4",
+      "aciklama": "Maryland: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-md-kira",
@@ -10597,11 +11469,11 @@
     },
     {
       "kimlik": "us-fk-mi-fhfa-yil",
-      "deger": "+%3,8",
-      "aciklama": "Michigan: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%3,3",
+      "aciklama": "Michigan: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-mi-kira",
@@ -10629,19 +11501,19 @@
     },
     {
       "kimlik": "us-fk-miami-fhfa-5yil",
-      "deger": "+%57,4",
-      "aciklama": "Miami-Miami Beach-Kendall metro alt bölgesi: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%48,2",
+      "aciklama": "Miami-Miami Beach-Kendall metro alt bölgesi: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-miami-fhfa-yil",
-      "deger": "−%0,3",
-      "aciklama": "Miami-Miami Beach-Kendall metro alt bölgesi: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%4,5",
+      "aciklama": "Miami-Miami Beach-Kendall metro alt bölgesi: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-miami-fmr-2",
@@ -10693,11 +11565,11 @@
     },
     {
       "kimlik": "us-fk-ny-fhfa-yil",
-      "deger": "+%3,5",
-      "aciklama": "New York eyaleti: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%4,7",
+      "aciklama": "New York eyaleti: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-ny-kira",
@@ -10725,19 +11597,19 @@
     },
     {
       "kimlik": "us-fk-nyc-fhfa-5yil",
-      "deger": "+%41,7",
-      "aciklama": "New York-Jersey City-White Plains metro alt bölgesi: FHFA endeksinin 2021’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%37,0",
+      "aciklama": "New York-Jersey City-White Plains metro alt bölgesi: FHFA endeksinin 2021’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-nyc-fhfa-yil",
-      "deger": "+%5,6",
-      "aciklama": "New York-Jersey City-White Plains metro alt bölgesi: FHFA endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
+      "deger": "+%3,3",
+      "aciklama": "New York-Jersey City-White Plains metro alt bölgesi: FHFA endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeksten hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, 100 Largest Metropolitan Areas (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_metro.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-nyc-fmr-2",
@@ -10781,11 +11653,11 @@
     },
     {
       "kimlik": "us-fk-oh-fhfa-yil",
-      "deger": "+%4,4",
-      "aciklama": "Ohio: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%3,6",
+      "aciklama": "Ohio: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-oh-kira",
@@ -10813,11 +11685,11 @@
     },
     {
       "kimlik": "us-fk-tx-fhfa-yil",
-      "deger": "+%0,5",
-      "aciklama": "Teksas: FHFA konut fiyat endeksinin 2025’in ikinci çeyreğinden 2026’nın ikinci çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
+      "deger": "+%1,4",
+      "aciklama": "Teksas: FHFA konut fiyat endeksinin 2025’in üçüncü çeyreğinden 2026’nın üçüncü çeyreğine değişimi (mevsimsellikten arındırılmış endeks değerlerinden hesaplandı).",
       "kaynakAd": "FHFA: House Price Index, Purchase-Only Indexes, States (Quarterly, Seasonally Adjusted)",
       "kaynakUrl": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
-      "sonDogrulama": "2026-11-23"
+      "sonDogrulama": "2026-12-14"
     },
     {
       "kimlik": "us-fk-tx-kira",
@@ -10934,10 +11806,10 @@
     {
       "kimlik": "us-viz-eb5-guncelleme",
       "deger": "1 Ocak 2027",
-      "aciklama": "EB-5 asgari yatırım tutarlarının CPI-U’ya göre ilk enflasyon güncellemesinin geçerli olacağı başvuru tarihi. Yeni tutarlar 23 Kasım 2026 itibarıyla USCIS sayfasında ve Federal Register’da yayımlanmamıştı.",
-      "kaynakAd": "USCIS: About the EB-5 Visa Classification (son güncelleme 18 Kasım 2025)",
-      "kaynakUrl": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
-      "sonDogrulama": "2026-11-23"
+      "aciklama": "EB-5 asgari yatırım tutarlarının CPI-U’ya göre ilk enflasyon güncellemesinin geçerli olduğu başvuru tarihi. Yeni tutarlar 28 Aralık 2026’da Federal Register’da yayımlandı.",
+      "kaynakAd": "Federal Register: Adjustment of the EB-5 Minimum Investment Amounts (2026-26241, 28 Aralık 2026)",
+      "kaynakUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "sonDogrulama": "2026-12-28"
     },
     {
       "kimlik": "us-viz-eb5-i829-pencere",
@@ -11017,14 +11889,6 @@
       "aciklama": "EB-5 başvuru ücretlerini yeniden belirleyen nihai kuralın yürürlük tarihi; bu tarihten itibaren postalanan başvurular yeni ücretlerle yapılır.",
       "kaynakAd": "Federal Register: U.S. Citizenship and Immigration Services EB-5 Fee Rule (2026-20016, 30 Eylül 2026)",
       "kaynakUrl": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
-      "sonDogrulama": "2026-11-23"
-    },
-    {
-      "kimlik": "us-viz-eb5-yayim-yok",
-      "deger": "23 Kasım 2026",
-      "aciklama": "Federal Register’da 2026 boyunca EB-5 ile ilgili yayımlanan belgeler tarandı: ücret kuralı, önerilen bütünlük kuralı ve bilgi toplama bildirimleri var; 2027 yatırım tutarlarını açıklayan bir bildirim bu tarih itibarıyla yok.",
-      "kaynakAd": "Federal Register API: 1 Ocak – 23 Kasım 2026 arasında EB-5 terimiyle yayımlanan belgeler",
-      "kaynakUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=30&order=newest&conditions%5Bterm%5D=EB-5&conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01",
       "sonDogrulama": "2026-11-23"
     },
     {

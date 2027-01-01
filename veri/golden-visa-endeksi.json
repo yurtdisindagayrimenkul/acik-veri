@@ -7,9 +7,9 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "atif": "Kaynak: Yurtdışında Gayrimenkul, yurtdisindagayrimenkul.com",
-  "ay": "2026-12",
-  "tarih": "2026-12-28",
-  "sonDogrulama": "2026-11-23",
+  "ay": "2027-01",
+  "tarih": "2027-01-01",
+  "sonDogrulama": "2027-01-01",
   "not": "Genel bilgidir; göç ya da hukuk tavsiyesi değildir. Başvurudan önce resmî kaynaktan güncel koşulları kontrol edin.",
   "programlar": [
     {
@@ -59,7 +59,7 @@
       "esik": "300.000 €",
       "kaynakAd": "Kıbrıs Göç Dairesi (Migration Department)",
       "kaynakUrl": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
-      "sonDogrulama": "2026-11-23",
+      "sonDogrulama": "2026-12-21",
       "rehber": "/ulkeler/kibrista-ev-almak/"
     },
     {
@@ -84,12 +84,12 @@
     },
     {
       "ulke": "Macaristan",
-      "ad": "Ev alımıyla oturum",
-      "durum": "yok",
-      "esik": "Ev alımı yolu yok",
-      "kaynakAd": "Nemzeti Jogszabálytár: 2023. évi XC. törvény",
-      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2023-90-00-00",
-      "sonDogrulama": "2026-11-23",
+      "ad": "Misafir yatırımcı izni: fon payı ya da bağış",
+      "durum": "kapandi",
+      "esik": "Kapandı: 1 Ocak 2027",
+      "kaynakAd": "Magyar Közlöny 2026/206: 2026. évi CXIV. törvény, 183., 184. ve 215. maddeler (29 Aralık 2026)",
+      "kaynakUrl": "https://njt.jog.gov.hu/jogszabaly/2026-114-00-00",
+      "sonDogrulama": "2027-01-01",
       "rehber": "/ulkeler/macaristanda-yatirimla-oturum-izni/"
     },
     {
